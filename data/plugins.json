@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T23:17:46.909Z",
+  "lastUpdated": "2026-11-28T22:04:15.181Z",
   "plugins": [
     {
       "id": "monochromepenguin-publicvalue",
@@ -8,7 +8,7 @@
       "author": "MonochromePenguin",
       "authorUrl": "https://github.com/MonochromePenguin",
       "repoUrl": "https://github.com/MonochromePenguin/PublicValue",
-      "downloadUrl": "https://github.com/MonochromePenguin/PublicValue/releases/tag/v1.0.0",
+      "downloadUrl": "https://github.com/MonochromePenguin/PublicValue/releases/tag/v1.0.1",
       "category": "other",
       "tags": [
         "その他"
@@ -16,13 +16,49 @@
       "stars": 0,
       "createdAt": "2026-11-27T07:37:29Z",
       "lastUpdated": "2026-11-27T22:00:59Z",
-      "latestVersion": "v1.0.0",
+      "latestVersion": "v1.0.1",
       "license": "MIT"
+    },
+    {
+      "id": "dolphin-kun-multiuseredit",
+      "name": "MultiUserEdit",
+      "description": "複数人が同じプロジェクトを同時に編集できるようにするプラグインです。",
+      "author": "Dolphin-kun",
+      "authorUrl": "https://github.com/Dolphin-kun",
+      "repoUrl": "https://github.com/Dolphin-kun/MultiUserEdit",
+      "downloadUrl": "https://github.com/Dolphin-kun/MultiUserEdit/releases/tag/v2.0.0",
+      "category": "utility",
+      "tags": [
+        "ユーティリティ"
+      ],
+      "stars": 12,
+      "createdAt": "2026-09-13T04:54:33Z",
+      "lastUpdated": "2026-11-10T07:26:31Z",
+      "latestVersion": "v2.0.0",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "nennneko5787-ymm4minecraftavatar",
+      "name": "YMM4MinecraftAvatar",
+      "description": "マイクラのアバターを動画に表示させるプラグイン。",
+      "author": "nennneko5787",
+      "authorUrl": "https://github.com/nennneko5787",
+      "repoUrl": "https://github.com/nennneko5787/YMM4MinecraftAvatar",
+      "downloadUrl": "https://github.com/nennneko5787/YMM4MinecraftAvatar/releases/tag/1.0.2",
+      "category": "other",
+      "tags": [
+        "その他"
+      ],
+      "stars": 4,
+      "createdAt": "2026-07-04T10:53:48Z",
+      "lastUpdated": "2026-07-13T11:28:56Z",
+      "latestVersion": "1.0.2",
+      "license": ""
     },
     {
       "id": "haisangames813-movingpreviewplugin",
       "name": "MovingPreviewPlugin",
-      "description": "拡大縮小移動が可能なプレビューウィンドウを追加するツールプラグインです",
+      "description": "拡大縮小移動が可能なプレビューウィ��ドウを追加するツールプラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/MovingPreviewPlugin",
@@ -112,7 +148,7 @@
     {
       "id": "dolphin-kun-ymm4craft",
       "name": "YMM4Craft",
-      "description": "YMM4（ゆっくりMovieMaker4）で、Minecraft（Java版）の世界をそのまま映像として使えるようにするプラ���インと Mod です。 カメラ・時刻・天気・プレイヤーや Mob を YMM4 のタイムラインで動かせるほか、録画したプレイを好きな視点から再生できます。",
+      "description": "YMM4（ゆっくりMovieMaker4）で、Minecraft（Java版）の世界をそのまま映像として使えるようにするプラグインと Mod です。 カメラ・時刻・天気・プレイヤーや Mob を YMM4 のタイムラインで動かせるほか、録画した���レイを好きな視点から再生できます。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/YMM4Craft",
@@ -130,7 +166,7 @@
     {
       "id": "tebasaki-bsg-ymm4puppetkai",
       "name": "YMM4PuppetKai",
-      "description": "パペット変形に切れ込みを入れる機能を加えたものです。処理も変更し、同じ処理時間でより高精度になっています。",
+      "description": "パペット変形に切れ込みを入れる機��を加えたものです。処理も変更し、同じ処理時間でより高精度になっています。",
       "author": "tebasaki-bsg",
       "authorUrl": "https://github.com/tebasaki-bsg",
       "repoUrl": "https://github.com/tebasaki-bsg/YMM4PuppetKai",
@@ -255,24 +291,6 @@
       "lastUpdated": "2026-11-18T07:46:50Z",
       "latestVersion": "",
       "license": "LGPL-3.0"
-    },
-    {
-      "id": "dolphin-kun-multiuseredit",
-      "name": "MultiUserEdit",
-      "description": "複数人が同じプロジェクトを同時に編集できるようにするプラグインです。",
-      "author": "Dolphin-kun",
-      "authorUrl": "https://github.com/Dolphin-kun",
-      "repoUrl": "https://github.com/Dolphin-kun/MultiUserEdit",
-      "downloadUrl": "https://github.com/Dolphin-kun/MultiUserEdit/releases/tag/v1.2.5",
-      "category": "utility",
-      "tags": [
-        "ユーティリティ"
-      ],
-      "stars": 12,
-      "createdAt": "2026-09-13T04:54:33Z",
-      "lastUpdated": "2026-11-10T07:26:31Z",
-      "latestVersion": "v1.2.5",
-      "license": "MIT"
     },
     {
       "id": "teamneoutl-madoka-launcher",
@@ -769,7 +787,7 @@
     {
       "id": "sinbetakun-sintachieplugin",
       "name": "SinTachiePlugin",
-      "description": "高度な立ち絵制御のため��YMM4プラグイン",
+      "description": "高度な立ち絵制御のためのYMM4プラグイン",
       "author": "sinBetaKun",
       "authorUrl": "https://github.com/sinBetaKun",
       "repoUrl": "https://github.com/sinBetaKun/SinTachiePlugin",
@@ -805,7 +823,7 @@
     {
       "id": "jiraiyap-speech-time-tracker",
       "name": "Speech-Time-Tracker",
-      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行えます。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％）の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリッ��での再集計 ■ 詳細・ダウンロード（.ymme）",
+      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行えます。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％）の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリックでの再集計 ■ 詳細・ダウンロード（.ymme）",
       "author": "jiraiyap",
       "authorUrl": "https://github.com/jiraiyap",
       "repoUrl": "https://github.com/jiraiyap/Speech-Time-Tracker",
@@ -953,7 +971,7 @@
     {
       "id": "leftcontroller0518-channelremap",
       "name": "ChannelRemap",
-      "description": "カラーチャ���ネルを別のチャンネルに割り当てることができるYMM4プラグインです。",
+      "description": "カラーチャンネルを別のチャンネルに割り当てることができるYMM4プラグインです。",
       "author": "leftcontroller0518",
       "authorUrl": "https://github.com/leftcontroller0518",
       "repoUrl": "https://github.com/leftcontroller0518/ChannelRemap",
@@ -1263,7 +1281,7 @@
     {
       "id": "bluemistel-ymm4-2dcamera",
       "name": "YMM4-2DCamera",
-      "description": "平面的な2DカメラワークにFOV(パースの強弱)とDOF(Z被写界深度)を与えるYMM4映像エフェクトプラグインです。",
+      "description": "平面的な2DカメラワークにFOV(パースの強弱)とDOF(Z被写界深度)��与えるYMM4映像エフェクトプラグインです。",
       "author": "bluemistel",
       "authorUrl": "https://github.com/bluemistel",
       "repoUrl": "https://github.com/bluemistel/YMM4-2DCamera",
@@ -1410,7 +1428,7 @@
     {
       "id": "panko200-vectormelt",
       "name": "VectorMelt",
-      "description": "YMM4で動く映像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームの���を変更してぐちゃぐちゃに崩します。",
+      "description": "YMM4で動く映像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームのみを変更してぐちゃぐちゃに崩します。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/VectorMelt",
@@ -1647,7 +1665,7 @@
     {
       "id": "panko200-seededrandommovement",
       "name": "SeededRandomMovement",
-      "description": "YMM4で動くイージング追加プラグインです。シード付きランダム移動が追加されます。シードを指定することができるランダ��移動方式です。",
+      "description": "YMM4で動くイージング追加プラグインです。シード付きランダム移動が追加されます。シードを指定することができるランダム移動方式です。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SeededRandomMovement",
@@ -1773,7 +1791,7 @@
     {
       "id": "panko200-iyahon-shapecore",
       "name": "Iyahon_ShapeCore",
-      "description": "YMM$で動く映像エフェクトプラグインです。入力されたラスター画像を、無理やりベクター化して、そのベクター化されたデータに対��て、処理を追加できます。コア以外のプラグインを入れなければ、意味を成しません。",
+      "description": "YMM$で動く映像エフェクトプラグインです。入力されたラスター画像を、無理やりベクター化して、そのベクター化されたデータに対して、処理を追加できます。コア以外のプラグインを入れなければ、意味を成しません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Iyahon_ShapeCore",
@@ -1901,24 +1919,6 @@
       "license": "MIT"
     },
     {
-      "id": "nennneko5787-ymm4minecraftavatar",
-      "name": "YMM4MinecraftAvatar",
-      "description": "マイクラのアバターを動画に表示させるプラグイン。",
-      "author": "nennneko5787",
-      "authorUrl": "https://github.com/nennneko5787",
-      "repoUrl": "https://github.com/nennneko5787/YMM4MinecraftAvatar",
-      "downloadUrl": "https://github.com/nennneko5787/YMM4MinecraftAvatar/releases/tag/1.0.1",
-      "category": "other",
-      "tags": [
-        "その他"
-      ],
-      "stars": 4,
-      "createdAt": "2026-07-04T10:53:48Z",
-      "lastUpdated": "2026-07-13T11:28:56Z",
-      "latestVersion": "1.0.1",
-      "license": ""
-    },
-    {
       "id": "panko200-colortemperaturecorrection",
       "name": "ColorTemperatureCorrection",
       "description": "YMM4で動く映像エフェクトプラグインです。色温度を変えられます。何故か標準機能にない(と思われる)ので作りました。",
@@ -1975,7 +1975,7 @@
     {
       "id": "panko200-sam3dobjectsplugin",
       "name": "SAM3DObjectsPlugin",
-      "description": "YMM4で動くツールプラグインです。SAM3Dを使って画像から、3Dモデルを作れるプラグインです。OBJLoaderが入っていれば、自動配置することも可能です。",
+      "description": "YMM4で動くツールプラグインです。SAM3Dを使って画像から、3Dモデルを作���るプラグインです。OBJLoaderが入っていれば、自動配置することも可能です。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SAM3DObjectsPlugin",
@@ -2265,7 +2265,7 @@
     {
       "id": "modurili-nineslice",
       "name": "NineSlice",
-      "description": "9スライスを使って画像の引き伸ばしやタイリン��ができるYMM4プラグイン",
+      "description": "9スライスを使って画像の引き伸ばしやタイリングができるYMM4プラグイン",
       "author": "modurili",
       "authorUrl": "https://github.com/modurili",
       "repoUrl": "https://github.com/modurili/NineSlice",
@@ -2409,14 +2409,14 @@
     {
       "id": "tanazun-linemarcheffect",
       "name": "LineMarchEffect",
-      "description": "YMM4 ライン行進エフェクトプラグイン",
+      "description": "YMM4 ライン行進��フェクトプラグイン",
       "author": "tanazun",
       "authorUrl": "https://github.com/tanazun",
       "repoUrl": "https://github.com/tanazun/LineMarchEffect",
       "downloadUrl": "https://github.com/tanazun/LineMarchEffect/releases/tag/v1.2.0",
-      "category": "video-effect",
+      "category": "other",
       "tags": [
-        "映像エフェクト"
+        "その他"
       ],
       "stars": 1,
       "createdAt": "2026-03-10T13:05:48Z",
@@ -2535,7 +2535,7 @@
     {
       "id": "haisangames813-usedmediafinderplugin",
       "name": "UsedMediaFinderPlugin",
-      "description": "使��/未使用メディアを検出しリネームを行えるツールプラグインです",
+      "description": "使用/未使用メディアを検出しリネームを行えるツールプラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/UsedMediaFinderPlugin",
@@ -2753,7 +2753,7 @@
     {
       "id": "benikazura-drawconversioneffect",
       "name": "DrawConversionEffect",
-      "description": "本来全ての映像エフェクトを処理した後に処理される拡大率、回転角、不透明度、左右反転を映像エフェクトを紹介するタイミングで処理します。(回転角の機能はバージョン2.0.0以降���除されてます。) また、上下反転にも対応しています。",
+      "description": "本来全ての映像エフェクトを処理した後に処理される拡大率、回転角、不透明度、左右反転を映像エフェクトを紹介するタイミングで処理します。(回転角の機能はバージョン2.0.0以降削除されてます。) また、上下反転にも対応しています。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/DrawConversionEffect",
@@ -2825,7 +2825,7 @@
     {
       "id": "panko200-ymm4-ffmosh",
       "name": "YMM4_ffMosh",
-      "description": "YMM4で動くツールプラグインです。ffglitchを使って、動画データを破壊して、データモッシュを発生させます。",
+      "description": "YMM4で動くツールプラグインです。ffglitchを使って、動画データを破壊��て、データモッシュを発生させます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/YMM4_ffMosh",
@@ -3077,7 +3077,7 @@
     {
       "id": "haisangames813-canvasplugin",
       "name": "CanvasPlugin",
-      "description": "ツールウィンドウ「キャンバス」を追加���るプラグイン",
+      "description": "ツールウィンドウ「キ��ンバス」を追加するプラグイン",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/CanvasPlugin",
@@ -3502,7 +3502,7 @@
     {
       "id": "benikazura-letterboxshape",
       "name": "LetterBoxShape",
-      "description": "図形オブジェクトにレターボックス（画面上下や左右の黒帯）を追加します。",
+      "description": "図形オブジェクトにレターボックス（画面上下や左右の黒帯）��追加します。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/LetterBoxShape",
@@ -3520,14 +3520,14 @@
     {
       "id": "benikazura-scrolleffect",
       "name": "ScrollEffect",
-      "description": "一定の方向に繰り返しスクロールを行う映像エフェクトを追加するYMM4用のプラグインです。",
+      "description": "一定の方向に繰り返しスクロールを行う映像エフェク���を追加するYMM4用のプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/ScrollEffect",
       "downloadUrl": "https://github.com/benikazura/ScrollEffect/releases/tag/ver1.2.1",
-      "category": "video-effect",
+      "category": "other",
       "tags": [
-        "映像エフェクト"
+        "その他"
       ],
       "stars": 1,
       "createdAt": "2025-08-23T12:14:42Z",
@@ -3664,7 +3664,7 @@
     {
       "id": "inuinu2022-sampleymmegetprojinfo",
       "name": "SampleYmmeGetProjInfo",
-      "description": "プラグインからYMM4の現在のプロジェクト情報を取得するためのサンプル",
+      "description": "プラグインからYMM4の現在のプロジェクト��報を取得するためのサンプル",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/SampleYmmeGetProjInfo",
