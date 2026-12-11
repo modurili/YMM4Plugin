@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-10T05:34:08.755Z",
+  "lastUpdated": "2026-12-11T07:31:40.807Z",
   "plugins": [
+    {
+      "id": "dolphin-kun-multiuseredit",
+      "name": "MultiUserEdit",
+      "description": "YMM4のプロジェクトを複数人で同時に編集できるようにするプラグインです。",
+      "author": "Dolphin-kun",
+      "authorUrl": "https://github.com/Dolphin-kun",
+      "repoUrl": "https://github.com/Dolphin-kun/MultiUserEdit",
+      "downloadUrl": "https://github.com/Dolphin-kun/MultiUserEdit/releases/tag/v2.0.3",
+      "category": "utility",
+      "tags": [
+        "ユーティリティ"
+      ],
+      "stars": 12,
+      "createdAt": "2026-09-13T04:54:33Z",
+      "lastUpdated": "2026-12-01T04:37:25Z",
+      "latestVersion": "v2.0.3",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "dolphin-kun-ymm43d",
+      "name": "YMM43D",
+      "description": "YMMに3D空間を追加するツール・エフェクト・図形が含まれたプラグインです。",
+      "author": "Dolphin-kun",
+      "authorUrl": "https://github.com/Dolphin-kun",
+      "repoUrl": "https://github.com/Dolphin-kun/YMM43D",
+      "downloadUrl": "https://github.com/Dolphin-kun/YMM43D/releases/tag/v3.2.0",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 5,
+      "createdAt": "2026-04-27T11:03:31Z",
+      "lastUpdated": "2026-12-01T04:36:05Z",
+      "latestVersion": "v3.2.0",
+      "license": "MIT"
+    },
     {
       "id": "scpgamerscp-ymm4mcp",
       "name": "ymm4MCP",
@@ -338,7 +374,7 @@
     {
       "id": "benikazura-letterboxshape",
       "name": "LetterBoxShape",
-      "description": "図形オブジェクトにレターボックス（画面上下や左右の黒帯）を追加します。",
+      "description": "図形オブジェクトにレターボックス（画��上下や左右の黒帯）を追加します。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/LetterBoxShape",
@@ -356,7 +392,7 @@
     {
       "id": "benikazura-scrolleffect",
       "name": "ScrollEffect",
-      "description": "一定の方向に繰り返しスクロールを行う映像エフェクトを追加するYMM4用のプラグインです。",
+      "description": "一定の方向に繰り返しスクロー���を行う映像エフェクトを追加するYMM4用のプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/ScrollEffect",
@@ -372,27 +408,9 @@
       "license": ""
     },
     {
-      "id": "dolphin-kun-multiuseredit",
-      "name": "MultiUserEdit",
-      "description": "YMM4のプロジェクトを複数人で同時に編集できるようにするプラグインです。",
-      "author": "Dolphin-kun",
-      "authorUrl": "https://github.com/Dolphin-kun",
-      "repoUrl": "https://github.com/Dolphin-kun/MultiUserEdit",
-      "downloadUrl": "https://github.com/Dolphin-kun/MultiUserEdit/releases/tag/v2.0.2",
-      "category": "utility",
-      "tags": [
-        "ユーティリティ"
-      ],
-      "stars": 12,
-      "createdAt": "2026-09-13T04:54:33Z",
-      "lastUpdated": "2026-12-01T04:37:25Z",
-      "latestVersion": "v2.0.2",
-      "license": "NOASSERTION"
-    },
-    {
       "id": "tebasaki-bsg-ymm4puppetkai",
       "name": "YMM4PuppetKai",
-      "description": "パペット変形に切れ込みを入れる機能を加えたものです。処理も変更し、同じ処理時間でより高精度になってい���す。",
+      "description": "パペット変形に切れ込みを入れる機能を���えたものです。処理も変更し、同じ処理時間でより高精度になっています。",
       "author": "tebasaki-bsg",
       "authorUrl": "https://github.com/tebasaki-bsg",
       "repoUrl": "https://github.com/tebasaki-bsg/YMM4PuppetKai",
@@ -446,7 +464,7 @@
     {
       "id": "benikazura-charactormotion",
       "name": "CharactorMotion",
-      "description": "20種類以上の立ち絵用アニメーションを一つの映像エフェクトにまとめたYMM4用のプラグインです。",
+      "description": "20種類以上の立ち絵用アニメーションを一つの映像エフェクトにまと��たYMM4用のプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/CharactorMotion",
@@ -536,7 +554,7 @@
     {
       "id": "benikazura-benikazuratransitionpacka",
       "name": "BenikazuraTransitionPackA",
-      "description": "汎用的な場面切り替えプラグインを収録したプラグイン10種セットです。",
+      "description": "汎用的な場面切り替えプラグインを収録したプラ��イン10種セットです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/BenikazuraTransitionPackA",
@@ -806,7 +824,7 @@
     {
       "id": "panko200-previewenhancer",
       "name": "PreviewEnhancer",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり、かつそこまで軽量化にもならないので、あんまり使い道はありません。",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり���かつそこまで軽量化にもならないので、あんまり使い道はありません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PreviewEnhancer",
@@ -1218,24 +1236,6 @@
       "license": "MIT"
     },
     {
-      "id": "dolphin-kun-ymm43d",
-      "name": "YMM43D",
-      "description": "YMMに3D空間を追加するツール・エフェクト・図形が含まれたプラグインです。",
-      "author": "Dolphin-kun",
-      "authorUrl": "https://github.com/Dolphin-kun",
-      "repoUrl": "https://github.com/Dolphin-kun/YMM43D",
-      "downloadUrl": "https://github.com/Dolphin-kun/YMM43D/releases/tag/v3.1.2",
-      "category": "video-effect",
-      "tags": [
-        "映像エフェクト"
-      ],
-      "stars": 5,
-      "createdAt": "2026-04-27T11:03:31Z",
-      "lastUpdated": "2026-12-01T04:36:05Z",
-      "latestVersion": "v3.1.2",
-      "license": "MIT"
-    },
-    {
       "id": "leftcontroller0518-echo",
       "name": "Echo",
       "description": "Aeのエコーを再現したYMM4プラグイン",
@@ -1382,7 +1382,7 @@
     {
       "id": "game-obera-ymm4-credit-plugin",
       "name": "ymm4-credit-plugin",
-      "description": "ゆっくりMovieMaker4 で使った素材のクレジットを ymmp から自動で書き出すプラグイン",
+      "description": "ゆっくりMovieMaker4 で使った素材のクレジットを ymmp から自動���書き出すプラグイン",
       "author": "game-obera",
       "authorUrl": "https://github.com/game-obera",
       "repoUrl": "https://github.com/game-obera/ymm4-credit-plugin",
@@ -1598,7 +1598,7 @@
     {
       "id": "haisangames813-proportionaldrawingplugin",
       "name": "ProportionalDrawingPlugin",
-      "description": "描画位置・拡大率を解像度に対する比率（％）で設定できるようにするプ��グインです。",
+      "description": "描画位置・拡大率を解像度に対する比率（％）で設定できるようにするプラグインです。",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/ProportionalDrawingPlugin",
@@ -1707,7 +1707,7 @@
     {
       "id": "haisangames813-texteditinginpreviewplugin",
       "name": "TextEditingInPreviewPlugin",
-      "description": "プレビュー上のテキストをダブルクリックす���ことでテキスト編集モードに入れるようにするプラグインです",
+      "description": "プレビュー上のテキストをダブルクリックすることでテキスト編集モードに入れるようにするプラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/TextEditingInPreviewPlugin",
@@ -1783,7 +1783,7 @@
     {
       "id": "panko200-i-distortchroma",
       "name": "I_DistortChroma",
-      "description": "YMM4 で動く映像エフェクトプラグインです。画像の明暗差から���ンプマップを計算し、光の屈折に従ってRGBがずれて描画されるエフェクトです。",
+      "description": "YMM4 で動く映像エフェクトプラグインです。画像の明暗差からバンプマップを計算し、光の屈折に従っ��RGBがずれて描画されるエフェクトです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/I_DistortChroma",
@@ -1873,7 +1873,7 @@
     {
       "id": "panko200-framefeedbackeffect",
       "name": "FrameFeedbackEffect",
-      "description": "YMM4で動く映像エフェクトプラグインです。1つ前のフレームをそのまま使って、そのフレームに任意のエフェクトをかけて合成するエフェクトです。1つ前のフレームを参照するということは、このエフェクトをかければ、フレームが前後つながり無限に続く形になります。",
+      "description": "YMM4で動く映像エフェクトプラグインです。1つ前のフレームをそのまま使って、そのフレームに任意のエフェクトをかけて合成するエフェクトです。1つ前のフレームを参照するということは、このエフェクトをかければ、フレームが前後つながり無限に続く形になり���す。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/FrameFeedbackEffect",
@@ -2459,7 +2459,7 @@
     {
       "id": "hazimeyou-ymmlinebarplugin",
       "name": "YMMLineBarPlugin",
-      "description": "YMMにセリフ入力欄を追加するプラグイン",
+      "description": "YMMにセリフ入力欄を追加するプ���グイン",
       "author": "hazimeyou",
       "authorUrl": "https://github.com/hazimeyou",
       "repoUrl": "https://github.com/hazimeyou/YMMLineBarPlugin",
@@ -2549,7 +2549,7 @@
     {
       "id": "panko200-pseudo3ddisplacementmap",
       "name": "Pseudo3DDisplacementMap",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。入力された深度マップによって、3D的に盛りあげます。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。入力され���深度マップによって、3D的に盛りあげます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Pseudo3DDisplacementMap",
@@ -2643,7 +2643,7 @@
     {
       "id": "panko200-colortemperaturecorrection",
       "name": "ColorTemperatureCorrection",
-      "description": "YMM4で動く映像エフェクトプラグインです。色温度を変えられます。何故か標準機能にない(と思われる)ので作りました。",
+      "description": "YMM4で動く映像エフェクト��ラグインです。色温度を変えられます。何故か標準機能にない(と思われる)ので作りました。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ColorTemperatureCorrection",
@@ -2897,7 +2897,7 @@
     {
       "id": "panko200-iyahon-texturemap",
       "name": "Iyahon_TextureMap",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、ノーマルマップ、深度マップなどをアイテムにかけて、3D的な描画ができるようになるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプ���グインです。カメラ値を使用して、ノーマルマップ、深度マップなどをアイテムにかけて、3D的な描画ができるようになるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Iyahon_TextureMap",
@@ -3203,7 +3203,7 @@
     {
       "id": "bluemistel-katasumicapture",
       "name": "KatasumiCapture",
-      "description": "デスクトップ上の任意の範囲を矩形選択し、クリップボードへコピーするか、タイムラインへ画像として貼り付けるYMM4プラグイン",
+      "description": "デスクトップ上の任意の範囲��矩形選択し、クリップボードへコピーするか、タイムラインへ画像として貼り付けるYMM4プラグイン",
       "author": "bluemistel",
       "authorUrl": "https://github.com/bluemistel",
       "repoUrl": "https://github.com/bluemistel/KatasumiCapture",
@@ -3439,7 +3439,7 @@
     {
       "id": "tetra-te-ratiooutlineeffect",
       "name": "RatioOutlineEffect",
-      "description": "比率で指定できる縁取りエフェクト",
+      "description": "比率で指定できる縁取りエフ���クト",
       "author": "tetra-te",
       "authorUrl": "https://github.com/tetra-te",
       "repoUrl": "https://github.com/tetra-te/RatioOutlineEffect",
@@ -3511,7 +3511,7 @@
     {
       "id": "panko200-ishshapemodifierpuckerbloat",
       "name": "ISHShapeModifierPuckerBloat",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡��パンク・膨張2使ってください",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierPuckerBloat",
@@ -3529,7 +3529,7 @@
     {
       "id": "panko200-ishshapemodifierroughen",
       "name": "ISHShapeModifierRoughen",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのラフを再現し��うとしました。が、あんまりいい出来にはなりませんでした……",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのラフを再現しようとしました。が、あんまりいい出来にはなりませんでした……",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierRoughen",
@@ -3619,7 +3619,7 @@
     {
       "id": "panko200-ishshaperendertrimpaths",
       "name": "ISHShapeRenderTrimPaths",
-      "description": "YMM4で動��映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのようなパスのトリミングみたいな、すなわち、パスに対して始点と終点にアニメーションを付ける機能です。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのようなパスのトリミングみたいな、すなわち、パスに対して始点と終点にアニメーションを付ける機能です。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeRenderTrimPaths",
@@ -3637,7 +3637,7 @@
     {
       "id": "panko200-ishshaperendervegas",
       "name": "ISHShapeRenderVegas",
-      "description": "YMM4で動く映像エフェクトプラグイ���です。ISHコアを前提プラグインとして動作します。Aeのベガスのようなエフェクト。つまり、パスに沿ってネオンのようなライトを作成できます",
+      "description": "YMM4で動く映像エフェクトプラグ��ンです。ISHコアを前提プラグインとして動作します。Aeのベガスのようなエフェクト。つまり、パスに沿ってネオンのようなライトを作成できます",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeRenderVegas",
@@ -3781,7 +3781,7 @@
     {
       "id": "hashibutogarasu-loopoverlayassist",
       "name": "LoopOverlayAssist",
-      "description": "ループ開始地点を発見しやすくす��プラグインです",
+      "description": "ループ開始地点を発見しやすくするプラグインです",
       "author": "Hashibutogarasu",
       "authorUrl": "https://github.com/Hashibutogarasu",
       "repoUrl": "https://github.com/Hashibutogarasu/LoopOverlayAssist",
@@ -4391,7 +4391,7 @@
     {
       "id": "tetra-te-specifiedshoweffect",
       "name": "SpecifiedShowEffect",
-      "description": "再生時、一時停止時、出力時の不透明度を指定できる映像エフェクトプラグイン",
+      "description": "再生時、一時停止時、出力時の不��明度を指定できる映像エフェクトプラグイン",
       "author": "tetra-te",
       "authorUrl": "https://github.com/tetra-te",
       "repoUrl": "https://github.com/tetra-te/SpecifiedShowEffect",
@@ -4593,7 +4593,7 @@
     {
       "id": "manju-summoner-samplereverseplaybackaudioeffectplugin",
       "name": "SampleReversePlaybackAudioEffectPlugin",
-      "description": "キャッシュ機構を備えたYMM4音声エフェクトの実装サンプルです。音声の逆再生機能を提供します。ただし、仮実装のため実用には適しません。",
+      "description": "キャッシュ機構を備えたYMM4音声エフェクトの実装サンプルです。音声の逆再生機能を提供��ます。ただし、仮実装のため実用には適しません。",
       "author": "manju-summoner",
       "authorUrl": "https://github.com/manju-summoner",
       "repoUrl": "https://github.com/manju-summoner/SampleReversePlaybackAudioEffectPlugin",
