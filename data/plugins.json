@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T22:33:30.023Z",
+  "lastUpdated": "2026-12-17T19:35:53.364Z",
   "plugins": [
     {
       "id": "dolphin-kun-multiuseredit",
@@ -8,7 +8,7 @@
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/MultiUserEdit",
-      "downloadUrl": "https://github.com/Dolphin-kun/MultiUserEdit/releases/tag/v2.0.5",
+      "downloadUrl": "https://github.com/Dolphin-kun/MultiUserEdit/releases/tag/v2.1.0",
       "category": "other",
       "tags": [
         "その他"
@@ -16,8 +16,26 @@
       "stars": 12,
       "createdAt": "2026-09-13T04:54:33Z",
       "lastUpdated": "2026-12-01T04:37:25Z",
-      "latestVersion": "v2.0.5",
+      "latestVersion": "v2.1.0",
       "license": "NOASSERTION"
+    },
+    {
+      "id": "leftcontroller0518-tilingplus",
+      "name": "TilingPlus",
+      "description": "YMM4用プラグイン、敷き詰めプラスのリポジトリです。敷き詰めプラスは、格子・曲線・3D空間散布などの配置や連番波打ちに加え、独立シード付きのランダムゆらぎ（XYZの負値やZ変動割合にも対応）や影響エリア、外部ソース連携をまとめて扱える映像エフェクトプラグインです。3D回転やビルボード表示、奥行き制御、HLSL/GPU高速化まで備えつつ、無駄な処理を抑えたシンプルな構成で実装しています。",
+      "author": "leftcontroller0518",
+      "authorUrl": "https://github.com/leftcontroller0518",
+      "repoUrl": "https://github.com/leftcontroller0518/TilingPlus",
+      "downloadUrl": "https://github.com/leftcontroller0518/TilingPlus/releases/tag/v1.0.0",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 1,
+      "createdAt": "2026-12-15T11:33:05Z",
+      "lastUpdated": "2026-12-15T11:43:50Z",
+      "latestVersion": "v1.0.0",
+      "license": "Apache-2.0"
     },
     {
       "id": "haisangames813-texttagtoolbuttonplugin",
@@ -74,24 +92,6 @@
       "lastUpdated": "2026-12-16T07:11:54Z",
       "latestVersion": "v0.1.0",
       "license": "MIT"
-    },
-    {
-      "id": "leftcontroller0518-tilingplus",
-      "name": "TilingPlus",
-      "description": "YMM4用プラグイン、敷き詰めプラスのリポジトリです。敷き詰めプラスは、格子・曲線・3D空間散布などの配置や連番波打ちに加え、独立シード付きのランダムゆらぎ（XYZの負値やZ変動割合にも対応）や影響エリア、外部ソース連携をまとめて扱える映像エフェクトプラグインです。3D回転やビルボード表示、奥行き制御、HLSL/GPU高速化まで備えつつ、無駄な処理を抑えたシンプルな構成で実装しています。",
-      "author": "leftcontroller0518",
-      "authorUrl": "https://github.com/leftcontroller0518",
-      "repoUrl": "https://github.com/leftcontroller0518/TilingPlus",
-      "downloadUrl": "https://github.com/leftcontroller0518/TilingPlus/releases/tag/v1.0.0",
-      "category": "video-effect",
-      "tags": [
-        "映像エフェクト"
-      ],
-      "stars": 1,
-      "createdAt": "2026-12-15T11:33:05Z",
-      "lastUpdated": "2026-12-15T11:43:50Z",
-      "latestVersion": "v1.0.0",
-      "license": "Apache-2.0"
     },
     {
       "id": "zexium-org-madoka",
@@ -233,7 +233,7 @@
     {
       "id": "haisangames813-characterimagereplaceeffect",
       "name": "CharacterImageReplaceEffect",
-      "description": "設定した文字を設定した画像に置き換える映像エフェクト「文字を画像に置換」を追加するプラグインです",
+      "description": "設定した文字を設定した画像に置き換える映像エフェクト「文字を画像に置換」を追加す��プラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/CharacterImageReplaceEffect",
@@ -791,7 +791,7 @@
     {
       "id": "benikazura-texttemplate",
       "name": "TextTemplate",
-      "description": "文字装飾をテンプレートとして保存し、ワンクリックでワンクリックで呼び出せるプラグインで��。",
+      "description": "文字装飾をテンプレートとして保存し、ワンクリッ��でワンクリックで呼び出せるプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/TextTemplate",
@@ -809,7 +809,7 @@
     {
       "id": "benikazura-individualkeyframe",
       "name": "IndividualKeyFrame",
-      "description": "子エフェクトに独自の中間点を設定できる映像エフェクトプラグインです。",
+      "description": "子エフェクトに独自の中間点を設定できる映像エフェクトプラグイ��です。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/IndividualKeyFrame",
@@ -1007,7 +1007,7 @@
     {
       "id": "panko200-easy3dpreview",
       "name": "Easy3DPreview",
-      "description": "YMM4で動くツール���ラグインです。3D空間をほぼマウス操作のみで簡単に見ることができ、3D空間での位置関係を簡単に把握することができるプラグインです。",
+      "description": "YMM4で動くツールプラグインです。3D空間をほぼマウ��操作のみで簡単に見ることができ、3D空間での位置関係を簡単に把握することができるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Easy3DPreview",
@@ -1241,7 +1241,7 @@
     {
       "id": "benikazura-timestamp",
       "name": "Timestamp",
-      "description": "専用のアイテムを配置するだけで簡単にYouTubeと��コニコ動画のタイムスタンプを作成できるYMM4用のプラグインです。",
+      "description": "専用のアイテムを配置するだけで簡単にYouTubeとニコニコ動画のタイムスタンプを作��できるYMM4用のプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/Timestamp",
@@ -1457,7 +1457,7 @@
     {
       "id": "panko200-timedisplacement",
       "name": "TimeDisplacement",
-      "description": "YMM4で動く映像エフェクトプラグインです。入力した画像(もしくは動画のその1フレーム)をもとに、そのアイテム内で行われるアニメーションに時間差を生み出すことができるようになる���像エフェクトプラグインです。 未来は映し出せません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。入力した画像(もしくは動画のその1フレーム)をもとに、そのアイテム内で行われるアニメーション���時間差を生み出すことができるようになる映像エフェクトプラグインです。 未来は映し出せません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/TimeDisplacement",
@@ -1948,7 +1948,7 @@
     {
       "id": "ar-ca-na-ymm4-effectiveposition",
       "name": "YMM4-EffectivePosition",
-      "description": "YMM4 のアイテム編集パネルに、グループ制御込みの実質座標を���示するプラグイン",
+      "description": "YMM4 のアイテム編集パネルに、グループ制御込みの実質座標を表示するプラグイン",
       "author": "ar-ca-na",
       "authorUrl": "https://github.com/ar-ca-na",
       "repoUrl": "https://github.com/ar-ca-na/YMM4-EffectivePosition",
@@ -2132,7 +2132,7 @@
     {
       "id": "hakhatz2486-ymm4-subtitle-exporter",
       "name": "ymm4-subtitle-exporter",
-      "description": "YMM4プラグイン。動画のエンコード不要で、字幕ファイルを複数形式とキャラ名有無を選択して出力します。",
+      "description": "YMM4プラグイン。動画のエンコード不要で、字幕ファイルを複数形���とキャラ名有無を選択して出力します。",
       "author": "hakhatz2486",
       "authorUrl": "https://github.com/hakhatz2486",
       "repoUrl": "https://github.com/hakhatz2486/ymm4-subtitle-exporter",
@@ -2315,7 +2315,7 @@
     {
       "id": "panko200-vectormelt",
       "name": "VectorMelt",
-      "description": "YMM4で動く映像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームのみを変更してぐちゃぐちゃに崩します。",
+      "description": "YMM4で動く映像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームのみを変更してぐちゃぐちゃに崩します���",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/VectorMelt",
@@ -2426,7 +2426,7 @@
     {
       "id": "tenkonta-uioverlayeffect",
       "name": "UIOverlayEffect",
-      "description": "プレビューのUIを映像エフェクトで再現し常時表示・出力を可能にするYMM4プラグイン",
+      "description": "プレビューのUIを映像エフェクトで再現し常時表示・出���を可能にするYMM4プラグイン",
       "author": "tenkonta",
       "authorUrl": "https://github.com/tenkonta",
       "repoUrl": "https://github.com/tenkonta/UIOverlayEffect",
@@ -2534,7 +2534,7 @@
     {
       "id": "panko200-simplescreenmotionblureffect",
       "name": "SimpleScreenMotionBlurEffect",
-      "description": "YMM4で動く映像エフェクトプラグインです。前回のフレームと比較して、どのピクセルがどれだけ動いたかのベクトルを使って、ブラーをかけます。そのアイテムの画像に対してモーションブラーをかけるので、画像自体が変化���ていない場合は、モーションブラーはかかりません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。前回のフレームと比較して、どのピクセルがどれだけ動いたかのベクトルを使って、ブラーをかけます。そのアイテムの画像に対してモーションブラーをかけるので、画像自体が変化していない場合は、モーションブラーはかかりません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SimpleScreenMotionBlurEffect",
@@ -2606,7 +2606,7 @@
     {
       "id": "panko200-simplepunctureexpansion2",
       "name": "SimplePunctureExpansion2",
-      "description": "YMM4で動く映像エフェクトプラグインです。パンク・膨張が動きます。このプラグインでは、割��いいパンク・膨張ができるかと思います。",
+      "description": "YMM4で動く映像エフェクトプラグインです。パンク・膨張が動きます。このプラグインでは、割といいパンク・膨張ができるかと思います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SimplePunctureExpansion2",
@@ -2900,7 +2900,7 @@
     {
       "id": "dolphin-kun-textsplitter",
       "name": "TextSplitter",
-      "description": "テキストを文字ごとに別のアイテムとして分割することができるツールプラグインです。",
+      "description": "テキストを文字ごとに別のアイテムと���て分割することができるツールプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/TextSplitter",
@@ -3044,7 +3044,7 @@
     {
       "id": "panko200-projectionsettings",
       "name": "ProjectionSettings",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、カメラの焦点距離の変更や、平行投影への変更ができるよう��なります。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、カメラの焦点距離の変更や、平行投影への変更ができるようになります。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ProjectionSettings",
@@ -3080,7 +3080,7 @@
     {
       "id": "haisangames813-weightcontrolplugin",
       "name": "WeightControlPlugin",
-      "description": "AviUtlにある制御文字を一部利用可能にするプラグインです",
+      "description": "AviUtl���ある制御文字を一部利用可能にするプラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/WeightControlPlugin",
@@ -3152,7 +3152,7 @@
     {
       "id": "panko200-particles3d",
       "name": "Particles3D",
-      "description": "YMM4��動く映像エフェクトプラグインです。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Particles3D",
@@ -3586,7 +3586,7 @@
     {
       "id": "panko200-ishshapemodifierpuckerbloat",
       "name": "ISHShapeModifierPuckerBloat",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。��易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierPuckerBloat",
@@ -3622,7 +3622,7 @@
     {
       "id": "panko200-ishshapemodifierwiggle",
       "name": "ISHShapeModifierWiggle",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのウィグルを再現しようとしたものです。が、あまりいい出来ではありません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのウィグルを再現しようとしたものです。が、あまりいい出来��はありません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierWiggle",
@@ -3802,7 +3802,7 @@
     {
       "id": "panko200-z-depthoffield",
       "name": "Z_DepthofField",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。カメラからのZ軸、もしくは、距離を使って、ピント距離と合致していない場合、アイテム全体にぼかしがかかります。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。カメラからのZ軸、もしくは、距離を使って、���ント距離と合致していない場合、アイテム全体にぼかしがかかります。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Z_DepthofField",
@@ -4148,7 +4148,7 @@
     {
       "id": "inuinu2022-ymm4tableshapeplugin",
       "name": "YMM4TableShapePlugin",
-      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形���ラグインです。",
+      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形プラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4TableShapePlugin",
@@ -4339,7 +4339,7 @@
     {
       "id": "dolphin-kun-shuffletext",
       "name": "ShuffleText",
-      "description": "YMM4に映像エフェクト「シャッフルテキスト」「シャッフルテキストカラー」「テキストをシャッフルしながら登場退場」エフェクトを追加するプラグインです。",
+      "description": "YMM4に映像エフェクト「シャッフルテキスト」「シャッフルテキストカラー」「テキストをシ���ッフルしながら登場退場」エフェクトを追加するプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/ShuffleText",
