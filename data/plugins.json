@@ -1,6 +1,60 @@
 {
-  "lastUpdated": "2026-12-18T19:35:20.601Z",
+  "lastUpdated": "2026-12-19T19:03:29.240Z",
   "plugins": [
+    {
+      "id": "hazimeyou-ymmtextjustification",
+      "name": "YMMTextJustification",
+      "description": "YMM4用 均等配置プラグイ���",
+      "author": "hazimeyou",
+      "authorUrl": "https://github.com/hazimeyou",
+      "repoUrl": "https://github.com/hazimeyou/YMMTextJustification",
+      "downloadUrl": "https://github.com/hazimeyou/YMMTextJustification/releases/tag/v0.3.0",
+      "category": "other",
+      "tags": [
+        "その他"
+      ],
+      "stars": 0,
+      "createdAt": "2026-11-18T20:33:16Z",
+      "lastUpdated": "2026-11-29T20:08:35Z",
+      "latestVersion": "v0.3.0",
+      "license": "MIT"
+    },
+    {
+      "id": "omi-key-ymm4-fastexport",
+      "name": "YMM4_FastExport",
+      "description": "説明なし",
+      "author": "omi-key",
+      "authorUrl": "https://github.com/omi-key",
+      "repoUrl": "https://github.com/omi-key/YMM4_FastExport",
+      "downloadUrl": "https://github.com/omi-key/YMM4_FastExport/releases/tag/v0.2.1",
+      "category": "other",
+      "tags": [
+        "その他"
+      ],
+      "stars": 1,
+      "createdAt": "2026-11-08T09:12:36Z",
+      "lastUpdated": "2026-11-24T13:53:21Z",
+      "latestVersion": "v0.2.1",
+      "license": "MIT"
+    },
+    {
+      "id": "leftcontroller0518-tilingplus",
+      "name": "TilingPlus",
+      "description": "YMM4用プラグイン、敷き詰めプラスのリポジトリです。敷き詰めプラスは、格子・曲線・3D空間散布などの配置や連番波打ちに加え、独立シード付きのランダムゆらぎ（XYZの負値やZ変動割合にも対応）や影響エリア、外部ソース連携をまとめて扱える映像エフェクトプラグインです。3D回転やビルボード表示、奥行き制御、HLSL/GPU高速化まで備えつつ、無駄な処理を抑えたシンプルな構成で実装しています。",
+      "author": "leftcontroller0518",
+      "authorUrl": "https://github.com/leftcontroller0518",
+      "repoUrl": "https://github.com/leftcontroller0518/TilingPlus",
+      "downloadUrl": "https://github.com/leftcontroller0518/TilingPlus/releases/tag/v1.0.0",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 1,
+      "createdAt": "2026-12-15T11:33:05Z",
+      "lastUpdated": "2026-12-15T11:43:50Z",
+      "latestVersion": "v1.0.0",
+      "license": "Apache-2.0"
+    },
     {
       "id": "leftcontroller0518-colorpicker-plus",
       "name": "colorpicker_plus",
@@ -40,7 +94,7 @@
     {
       "id": "dolphin-kun-multiuseredit",
       "name": "MultiUserEdit",
-      "description": "YMM4のプロジェクトを複数人で同時に編集できる���うにするプラグインです。",
+      "description": "YMM4のプロジェクトを複数人で同時に編集できるようにするプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/MultiUserEdit",
@@ -54,24 +108,6 @@
       "lastUpdated": "2026-12-01T04:37:25Z",
       "latestVersion": "v2.1.0",
       "license": "NOASSERTION"
-    },
-    {
-      "id": "leftcontroller0518-tilingplus",
-      "name": "TilingPlus",
-      "description": "YMM4用プラグイン、敷き詰めプラスのリポジトリです。敷き詰めプラスは、格子・曲線・3D空間散布などの配置や連番波打ちに加え、独立シード付きのランダムゆらぎ（XYZの負値やZ変動割合にも対応）や影響エリア、外部ソース連携をまとめて扱える映像エフェクトプラグインです。3D回転やビルボード表示、奥行き制御、HLSL/GPU高速化まで備えつつ、無駄な処理を抑えたシンプルな構成で実装しています。",
-      "author": "leftcontroller0518",
-      "authorUrl": "https://github.com/leftcontroller0518",
-      "repoUrl": "https://github.com/leftcontroller0518/TilingPlus",
-      "downloadUrl": "https://github.com/leftcontroller0518/TilingPlus/releases/tag/v1.0.0",
-      "category": "video-effect",
-      "tags": [
-        "映像エフェクト"
-      ],
-      "stars": 1,
-      "createdAt": "2026-12-15T11:33:05Z",
-      "lastUpdated": "2026-12-15T11:43:50Z",
-      "latestVersion": "v1.0.0",
-      "license": "Apache-2.0"
     },
     {
       "id": "haisangames813-texttagtoolbuttonplugin",
@@ -114,7 +150,7 @@
     {
       "id": "sola5866-ymm4colormanagementplugin",
       "name": "YMM4ColorManagementPlugin",
-      "description": "YMM4にカラーマネジメント機能を追加するプラグインです。",
+      "description": "YMM4に���ラーマネジメント機能を追加するプラグインです。",
       "author": "sola5866",
       "authorUrl": "https://github.com/sola5866",
       "repoUrl": "https://github.com/sola5866/YMM4ColorManagementPlugin",
@@ -231,7 +267,7 @@
     {
       "id": "tebasaki-bsg-ymm4-fastpsd",
       "name": "YMM4-FastPSD",
-      "description": "YMM4標準のPSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,「!」,「:flip」のルール��対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
+      "description": "YMM4標準のPSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,「!」,「:flip」のルールに対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
       "author": "tebasaki-bsg",
       "authorUrl": "https://github.com/tebasaki-bsg",
       "repoUrl": "https://github.com/tebasaki-bsg/YMM4-FastPSD",
@@ -287,7 +323,7 @@
     {
       "id": "manju-summoner-yukkurimoviemaker-plugin-community",
       "name": "YukkuriMovieMaker.Plugin.Community",
-      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプラグインはYMM4にデフォルトで組み込まれます。",
+      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプラグインはYMM4にデフ��ルトで組み込まれます。",
       "author": "manju-summoner",
       "authorUrl": "https://github.com/manju-summoner",
       "repoUrl": "https://github.com/manju-summoner/YukkuriMovieMaker.Plugin.Community",
@@ -480,24 +516,6 @@
       "createdAt": "2026-08-23T19:31:23Z",
       "lastUpdated": "2026-12-13T14:04:46Z",
       "latestVersion": "v2.0.0",
-      "license": "MIT"
-    },
-    {
-      "id": "hazimeyou-ymmtextjustification",
-      "name": "YMMTextJustification",
-      "description": "YMM4用 均等配置プラグイン",
-      "author": "hazimeyou",
-      "authorUrl": "https://github.com/hazimeyou",
-      "repoUrl": "https://github.com/hazimeyou/YMMTextJustification",
-      "downloadUrl": "https://github.com/hazimeyou/YMMTextJustification/releases/tag/v0.2.0",
-      "category": "other",
-      "tags": [
-        "その他"
-      ],
-      "stars": 0,
-      "createdAt": "2026-11-18T20:33:16Z",
-      "lastUpdated": "2026-11-29T20:08:35Z",
-      "latestVersion": "v0.2.0",
       "license": "MIT"
     },
     {
@@ -989,7 +1007,7 @@
     {
       "id": "panko200-previewenhancer",
       "name": "PreviewEnhancer",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり、かつそこまで軽量化にもならないので、あんまり使い道は���りません。",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり、かつそこまで軽量化にもならないので、あんまり使い道はありません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PreviewEnhancer",
@@ -1061,7 +1079,7 @@
     {
       "id": "panko200-reversemovementvalues",
       "name": "ReverseMovementValues",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。イージングにて値の反転を行うことができます。(イージングの反転ではないこ��に注意してください。)",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。イージングにて値の反転を行うことができます。(イージングの反転ではないことに注意してください。)",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ReverseMovementValues",
@@ -1223,7 +1241,7 @@
     {
       "id": "tetra-te-effectcategorycustomizer",
       "name": "EffectCategoryCustomizer",
-      "description": "エフェクト���カテゴリを自由に設定できるYMM4プラグイン",
+      "description": "エフェクトのカテゴリを自由に設定できるYMM4プラグイン",
       "author": "tetra-te",
       "authorUrl": "https://github.com/tetra-te",
       "repoUrl": "https://github.com/tetra-te/EffectCategoryCustomizer",
@@ -1475,7 +1493,7 @@
     {
       "id": "panko200-timedisplacement",
       "name": "TimeDisplacement",
-      "description": "YMM4で動く映像エフェクトプラグインです。入力した画像(もしくは動画のその1フレーム)をもとに、そのアイテム内で行われるアニメーションに時間差を生み出すことができるようになる映像エフェクトプラグインです。 未来は映し出せません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。入力した画像(もしくは動画のその1フレーム)をもとに、そのアイテム内で行われるアニメーションに時間差を生み出すことがで���るようになる映像エフェクトプラグインです。 未来は映し出せません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/TimeDisplacement",
@@ -1563,34 +1581,16 @@
       "license": "MIT"
     },
     {
-      "id": "omi-key-ymm4-fastexport",
-      "name": "YMM4_FastExport",
-      "description": "説明なし",
-      "author": "omi-key",
-      "authorUrl": "https://github.com/omi-key",
-      "repoUrl": "https://github.com/omi-key/YMM4_FastExport",
-      "downloadUrl": "https://github.com/omi-key/YMM4_FastExport/releases/tag/v0.2.0",
-      "category": "other",
-      "tags": [
-        "その他"
-      ],
-      "stars": 1,
-      "createdAt": "2026-11-08T09:12:36Z",
-      "lastUpdated": "2026-11-24T13:53:21Z",
-      "latestVersion": "v0.2.0",
-      "license": "MIT"
-    },
-    {
       "id": "haisangames813-templatewithpreviewbyhaisan",
       "name": "TemplateWithPreviewByHAIsan",
-      "description": "プレビュー付きのプリセット(テキスト/エフ��クト/テンプレート)と素材ライブラリを利用できるようにするプラグインのハイさんバージョンです",
+      "description": "プレビュー付きのプリセット(テキスト/エフェクト/テンプレート)と素材ライブラリを利用できるようにするプラグインのハイさんバージョンです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/TemplateWithPreviewByHAIsan",
       "downloadUrl": "https://github.com/HAIsanGames813/TemplateWithPreviewByHAIsan/releases",
-      "category": "text",
+      "category": "video-effect",
       "tags": [
-        "テキスト"
+        "映像エフェクト"
       ],
       "stars": 0,
       "createdAt": "2026-11-03T12:52:26Z",
@@ -1673,7 +1673,7 @@
     {
       "id": "panko200-longshadowinner",
       "name": "LongShadowInner",
-      "description": "YMM4で動く映像エフェクトプラグインです。「伸びる影」をテクスチャの内側に伸ばすことができるようになる映像エフェクトプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。「伸びる影」を���クスチャの内側に伸ばすことができるようになる映像エフェクトプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/LongShadowInner",
@@ -1854,7 +1854,7 @@
     {
       "id": "jiraiyap-speech-time-tracker",
       "name": "Speech-Time-Tracker",
-      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行え��す。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％）の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリックでの再集計 ■ 詳細・ダウンロード（.ymme）",
+      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行えま��。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％）の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリックでの再集計 ■ 詳細・ダウンロード（.ymme）",
       "author": "jiraiyap",
       "authorUrl": "https://github.com/jiraiyap",
       "repoUrl": "https://github.com/jiraiyap/Speech-Time-Tracker",
@@ -2204,7 +2204,7 @@
     {
       "id": "panko200-pathfolloweffect",
       "name": "PathFollowEffect",
-      "description": "YMM4で動く映���エフェクトプラグインです。パスに沿ってテキストを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
+      "description": "YMM4で動く映像エフェクトプラグインです。パスに沿ってテキ���トを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PathFollowEffect",
@@ -2606,7 +2606,7 @@
     {
       "id": "panko200-simplepunctureexpansion2",
       "name": "SimplePunctureExpansion2",
-      "description": "YMM4で動く映像エフェクトプラグインです。パンク・膨張が動きます。このプラグインでは、割といいパンク・膨張ができるかと思います。",
+      "description": "YMM4で動く映像エフェクトプラグインです。パンク・膨張が動きます。このプラグインでは、割といいパンク・膨張ができるかと���います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SimplePunctureExpansion2",
@@ -2754,7 +2754,7 @@
     {
       "id": "haisangames813-instantloopaudioeffect",
       "name": "InstantLoopAudioEffect",
-      "description": "音声の先頭部分をループできる音声エフェクトです",
+      "description": "音��の先頭部分をループできる音声エフェクトです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/InstantLoopAudioEffect",
@@ -2808,7 +2808,7 @@
     {
       "id": "panko200-fractonecorrection",
       "name": "FracToneCorrection",
-      "description": "YMM4で動く映像エフェクトプラグインです。色調補正に関して、もしRGBHSVLのそれぞ���値にて、最大値に達してしまった場合、再度最小値から繰り返す色調補正のプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。色調補正に関して、もしRGBHSVLのそれぞれ値にて、最大値に達してしまった場合、再度最小値から繰り返す色調補正のプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/FracToneCorrection",
@@ -3152,7 +3152,7 @@
     {
       "id": "panko200-particles3d",
       "name": "Particles3D",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
+      "description": "YMM4で動く映像エフェクトプラグイン���す。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Particles3D",
@@ -3586,7 +3586,7 @@
     {
       "id": "panko200-ishshapemodifierpuckerbloat",
       "name": "ISHShapeModifierPuckerBloat",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク���膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierPuckerBloat",
@@ -3658,7 +3658,7 @@
     {
       "id": "panko200-ishshaperendergradientstroke",
       "name": "ISHShapeRenderGradientStroke",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動きます。パスに沿って、真っ黒から真っ白に変化するようになります。ここに、ColorRampを使用すると、自由なグラデーションが表現できます。つまり、ColorRampないと���ともに動きません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動きます。パスに沿って、真っ黒から真っ白に変化するようになります。ここに、ColorRampを使用すると、自由なグラデーションが表現できます。つまり、ColorRampないとま���もに動きません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeRenderGradientStroke",
@@ -3982,7 +3982,7 @@
     {
       "id": "haisangames813-drawingsettingseffect",
       "name": "DrawingSettingsEffect",
-      "description": "基本的な描画設定ができる「描画設定」エフェクトを追加す���プラグイン",
+      "description": "基本的な描画設定ができる「描画設定」エフェクトを追加するプラグイン",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/DrawingSettingsEffect",
@@ -4167,7 +4167,7 @@
     {
       "id": "inuinu2022-ymm4objectlistplugin",
       "name": "YMM4ObjectListPlugin",
-      "description": "YMM4（ゆっくりムービーメーカ���4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
+      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4ObjectListPlugin",
