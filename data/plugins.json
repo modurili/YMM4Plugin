@@ -1,10 +1,46 @@
 {
-  "lastUpdated": "2026-12-19T19:03:29.240Z",
+  "lastUpdated": "2026-12-20T19:09:34.103Z",
   "plugins": [
+    {
+      "id": "tebasaki-bsg-ymm4-fastpsd",
+      "name": "YMM4-FastPSD",
+      "description": "YMM4標準のPSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,「!」,「:flip」のルールに対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
+      "author": "tebasaki-bsg",
+      "authorUrl": "https://github.com/tebasaki-bsg",
+      "repoUrl": "https://github.com/tebasaki-bsg/YMM4-FastPSD",
+      "downloadUrl": "https://github.com/tebasaki-bsg/YMM4-FastPSD/releases/tag/v1.4.5",
+      "category": "utility",
+      "tags": [
+        "ユーティリティ"
+      ],
+      "stars": 1,
+      "createdAt": "2026-11-15T19:12:04Z",
+      "lastUpdated": "2026-11-20T04:07:55Z",
+      "latestVersion": "v1.4.5",
+      "license": "MIT"
+    },
+    {
+      "id": "dolphin-kun-encodenavi",
+      "name": "EncodeNavi",
+      "description": "YMM4でタイムラインの素材を調べて目的に合った動画出力の設定を提案するツールプラグインです。",
+      "author": "Dolphin-kun",
+      "authorUrl": "https://github.com/Dolphin-kun",
+      "repoUrl": "https://github.com/Dolphin-kun/EncodeNavi",
+      "downloadUrl": "https://github.com/Dolphin-kun/EncodeNavi/releases/tag/v1.2.0",
+      "category": "video-output",
+      "tags": [
+        "動画出力"
+      ],
+      "stars": 1,
+      "createdAt": "2026-11-01T07:06:45Z",
+      "lastUpdated": "2026-11-06T08:03:51Z",
+      "latestVersion": "v1.2.0",
+      "license": "MIT"
+    },
     {
       "id": "hazimeyou-ymmtextjustification",
       "name": "YMMTextJustification",
-      "description": "YMM4用 均等配置プラグイ���",
+      "description": "YMM4用 均等配置プラグイン",
       "author": "hazimeyou",
       "authorUrl": "https://github.com/hazimeyou",
       "repoUrl": "https://github.com/hazimeyou/YMMTextJustification",
@@ -150,7 +186,7 @@
     {
       "id": "sola5866-ymm4colormanagementplugin",
       "name": "YMM4ColorManagementPlugin",
-      "description": "YMM4に���ラーマネジメント機能を追加するプラグインです。",
+      "description": "YMM4にカラーマネジメント機能を追加するプラグインです。",
       "author": "sola5866",
       "authorUrl": "https://github.com/sola5866",
       "repoUrl": "https://github.com/sola5866/YMM4ColorManagementPlugin",
@@ -265,24 +301,6 @@
       "license": "MIT"
     },
     {
-      "id": "tebasaki-bsg-ymm4-fastpsd",
-      "name": "YMM4-FastPSD",
-      "description": "YMM4標準のPSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,「!」,「:flip」のルールに対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
-      "author": "tebasaki-bsg",
-      "authorUrl": "https://github.com/tebasaki-bsg",
-      "repoUrl": "https://github.com/tebasaki-bsg/YMM4-FastPSD",
-      "downloadUrl": "https://github.com/tebasaki-bsg/YMM4-FastPSD/releases/tag/v1.4.4",
-      "category": "utility",
-      "tags": [
-        "ユーティリティ"
-      ],
-      "stars": 1,
-      "createdAt": "2026-11-15T19:12:04Z",
-      "lastUpdated": "2026-11-20T04:07:55Z",
-      "latestVersion": "v1.4.4",
-      "license": "MIT"
-    },
-    {
       "id": "mameh1nata-grunger",
       "name": "Grunger",
       "description": "説明なし",
@@ -323,7 +341,7 @@
     {
       "id": "manju-summoner-yukkurimoviemaker-plugin-community",
       "name": "YukkuriMovieMaker.Plugin.Community",
-      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプラグインはYMM4にデフ��ルトで組み込まれます。",
+      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプラグインはYMM4にデフォルトで組み込まれます。",
       "author": "manju-summoner",
       "authorUrl": "https://github.com/manju-summoner",
       "repoUrl": "https://github.com/manju-summoner/YukkuriMovieMaker.Plugin.Community",
@@ -377,7 +395,7 @@
     {
       "id": "dolphin-kun-ymm43d",
       "name": "YMM43D",
-      "description": "YMMに3D空間を追加するツール・エフェクト・図形が含まれたプラグインです。",
+      "description": "YMMに3D空間を追加するツール・エフェクト・図形が���まれたプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/YMM43D",
@@ -953,7 +971,7 @@
     {
       "id": "mine-tech-jp-ymm4raindrop",
       "name": "YMM4Raindrop",
-      "description": "YMM4用の非公式映像エフェクト「雫と拭痕」。曇りガラスの拭き取りと雨粒・雨だれを表現します。",
+      "description": "YMM4用の非公式映像エフェクト「雫と拭痕」。曇りガラスの拭き取りと雨粒・雨だれ���表現します。",
       "author": "Mine-Tech-JP",
       "authorUrl": "https://github.com/Mine-Tech-JP",
       "repoUrl": "https://github.com/Mine-Tech-JP/YMM4Raindrop",
@@ -1079,7 +1097,7 @@
     {
       "id": "panko200-reversemovementvalues",
       "name": "ReverseMovementValues",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。イージングにて値の反転を行うことができます。(イージングの反転ではないことに注意してください。)",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。イージングにて値の反転を行うことができます。(イージングの���転ではないことに注意してください。)",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ReverseMovementValues",
@@ -1133,7 +1151,7 @@
     {
       "id": "panko200-iterativemovementextension",
       "name": "IterativeMovementExtension",
-      "description": "YMM4で動くイージング追加プラグインです。反復移動（拡張）が追加され、位相、反復の仕方などが指定できます。",
+      "description": "YMM4で動くイージング追加プラグイ���です。反復移動（拡張）が追加され、位相、反復の仕方などが指定できます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/IterativeMovementExtension",
@@ -1493,7 +1511,7 @@
     {
       "id": "panko200-timedisplacement",
       "name": "TimeDisplacement",
-      "description": "YMM4で動く映像エフェクトプラグインです。入力した画像(もしくは動画のその1フレーム)をもとに、そのアイテム内で行われるアニメーションに時間差を生み出すことがで���るようになる映像エフェクトプラグインです。 未来は映し出せません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。入力した画像(もしくは動画のその1フレーム)をもとに、そのアイテム内で行われるアニメーションに時間差を生み出すことができるようになる映像エフェクトプラグインです。 未来は映し出せません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/TimeDisplacement",
@@ -1653,27 +1671,9 @@
       "license": "MIT"
     },
     {
-      "id": "dolphin-kun-encodenavi",
-      "name": "EncodeNavi",
-      "description": "YMM4でタイムラインの素材を調べて目的に合った動画出力の設定を提案するツールプラグインです。",
-      "author": "Dolphin-kun",
-      "authorUrl": "https://github.com/Dolphin-kun",
-      "repoUrl": "https://github.com/Dolphin-kun/EncodeNavi",
-      "downloadUrl": "https://github.com/Dolphin-kun/EncodeNavi/releases/tag/v1.1.0",
-      "category": "video-output",
-      "tags": [
-        "動画出力"
-      ],
-      "stars": 1,
-      "createdAt": "2026-11-01T07:06:45Z",
-      "lastUpdated": "2026-11-06T08:03:51Z",
-      "latestVersion": "v1.1.0",
-      "license": "MIT"
-    },
-    {
       "id": "panko200-longshadowinner",
       "name": "LongShadowInner",
-      "description": "YMM4で動く映像エフェクトプラグインです。「伸びる影」を���クスチャの内側に伸ばすことができるようになる映像エフェクトプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。「伸びる影」をテクスチャの内側に伸ばすことができるようになる映像エフェクトプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/LongShadowInner",
@@ -1854,7 +1854,7 @@
     {
       "id": "jiraiyap-speech-time-tracker",
       "name": "Speech-Time-Tracker",
-      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行えま��。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％）の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリックでの再集計 ■ 詳細・ダウンロード（.ymme）",
+      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行えます。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％）の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリックでの再集計 ■ 詳細・ダウンロード（.ymme）",
       "author": "jiraiyap",
       "authorUrl": "https://github.com/jiraiyap",
       "repoUrl": "https://github.com/jiraiyap/Speech-Time-Tracker",
@@ -2588,14 +2588,14 @@
     {
       "id": "panko200-iyahon-shapecore",
       "name": "Iyahon_ShapeCore",
-      "description": "YMM$で動く映像エフェクトプラグインです。入力されたラスター画像を、無理やりベクター化して、そのベクター化されたデータに対して、処理を追加できます。コア以外のプラグインを入れなければ、意味を成しません。",
+      "description": "YMM$で動く映像エフェク��プラグインです。入力されたラスター画像を、無理やりベクター化して、そのベクター化されたデータに対して、処理を追加できます。コア以外のプラグインを入れなければ、意味を成しません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Iyahon_ShapeCore",
       "downloadUrl": "https://github.com/panko200/Iyahon_ShapeCore/releases/tag/v0.1.2",
-      "category": "video-effect",
+      "category": "other",
       "tags": [
-        "映像エフェクト"
+        "その他"
       ],
       "stars": 2,
       "createdAt": "2026-02-27T13:35:21Z",
@@ -2606,7 +2606,7 @@
     {
       "id": "panko200-simplepunctureexpansion2",
       "name": "SimplePunctureExpansion2",
-      "description": "YMM4で動く映像エフェクトプラグインです。パンク・膨張が動きます。このプラグインでは、割といいパンク・膨張ができるかと���います。",
+      "description": "YMM4で動く映像エフェクトプラグインです。パンク・膨張が動きます。このプラグインでは、割といいパンク・膨張ができるかと思います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SimplePunctureExpansion2",
@@ -2754,7 +2754,7 @@
     {
       "id": "haisangames813-instantloopaudioeffect",
       "name": "InstantLoopAudioEffect",
-      "description": "音��の先頭部分をループできる音声エフェクトです",
+      "description": "音声の先頭部分をループできる音声エフェクトです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/InstantLoopAudioEffect",
@@ -2808,7 +2808,7 @@
     {
       "id": "panko200-fractonecorrection",
       "name": "FracToneCorrection",
-      "description": "YMM4で動く映像エフェクトプラグインです。色調補正に関して、もしRGBHSVLのそれぞれ値にて、最大値に達してしまった場合、再度最小値から繰り返す色調補正のプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。色調補正に関して、もしRGBHSVLのそれぞれ値にて、最大値に達してしまっ��場合、再度最小値から繰り返す色調補正のプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/FracToneCorrection",
@@ -3098,7 +3098,7 @@
     {
       "id": "panko200-pseudodepthoffield",
       "name": "PseudoDepthofField",
-      "description": "YMM4で動く映像エフェクトプラグインです。画像から、AIを使用して深度を推定し、その深度マップを使って、ぼかしをかける範囲を指定し、被写界深度的な効果を生み出せるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。画像から、AIを使用して深度を推定し、その深度マップを使って、ぼかしを���ける範囲を指定し、被写界深度的な効果を生み出せるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PseudoDepthofField",
@@ -3152,7 +3152,7 @@
     {
       "id": "panko200-particles3d",
       "name": "Particles3D",
-      "description": "YMM4で動く映像エフェクトプラグイン���す。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Particles3D",
@@ -3297,7 +3297,7 @@
     {
       "id": "panko200-timelineart",
       "name": "TimelineArt",
-      "description": "YMM$で動くツールプラグインです。エイプリルフールプラグインです。ツールを追加し、画像を入力することで、タイムライン上にその画像を表現することができるようになります。",
+      "description": "YMM$で動くツールプラグインです。エイプリルフールプラグインです。ツールを追加し、��像を入力することで、タイムライン上にその画像を表現することができるようになります。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/TimelineArt",
@@ -3315,7 +3315,7 @@
     {
       "id": "panko200-ymm4-ntsc-rs",
       "name": "YMM4_ntsc-rs",
-      "description": "YMM4で動く映像エフェクトプラグインです。ntsc-rsを利用して、VHS風の加工をすることができるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ntsc-rsを利用して���VHS風の加工をすることができるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/YMM4_ntsc-rs",
@@ -3370,7 +3370,7 @@
     {
       "id": "modurili-imageoverlay",
       "name": "ImageOverlay",
-      "description": "映像エフェクトで画像・動画を挿入することができるYMM4プラグイン",
+      "description": "映像エフェクトで画像・動画を挿入することができるYMM4プラ���イン",
       "author": "modurili",
       "authorUrl": "https://github.com/modurili",
       "repoUrl": "https://github.com/modurili/ImageOverlay",
@@ -3388,7 +3388,7 @@
     {
       "id": "panko200-ymm4simplegraphingfunctions",
       "name": "YMM4SimpleGraphingfunctions",
-      "description": "YMM4で動く図形プラグインです。関数を入力すると、グラフが描画されます。だいぶ無理やりですが、変数にも対応しています。",
+      "description": "YMM4で動く図形プラグインです。関数を入力すると、グラフが描画されます。��いぶ無理やりですが、変数にも対応しています。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/YMM4SimpleGraphingfunctions",
@@ -3424,7 +3424,7 @@
     {
       "id": "panko200-pseudo3dline",
       "name": "Pseudo3DLine",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、立体的な線を引くことが出来る映像エフェクトです。図形アイテムでないのは、アイテム側から、カメラ値を使う方法がわからなかったからです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、立体的な線を引くことが出来る映像エフェクトです。図形アイテムでないのは���アイテム側から、カメラ値を使う方法がわからなかったからです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Pseudo3DLine",
@@ -3568,7 +3568,7 @@
     {
       "id": "panko200-ishshapemodifieroffsetpaths",
       "name": "ISHShapeModifierOffsetPaths",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパスのオフセットを再現しようとしました。パスを保ったまま、線の内側・外側へ均等に拡大または縮小した新しいパスを生成する機能です。らしいです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパスのオフセットを再現しようとし��した。パスを保ったまま、線の内側・外側へ均等に拡大または縮小した新しいパスを生成する機能です。らしいです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierOffsetPaths",
@@ -3640,7 +3640,7 @@
     {
       "id": "panko200-ishshapemodifierzigzag",
       "name": "ISHShapeModifierZigZag",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのジグザグを再現しようとしたものです。つまり、パスをジグザグに変形する機能です。",
+      "description": "YMM4で動く映像エフェクトプ���グインです。ISHコアを前提プラグインとして動作します。Aeのジグザグを再現しようとしたものです。つまり、パスをジグザグに変形する機能です。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierZigZag",
@@ -3658,7 +3658,7 @@
     {
       "id": "panko200-ishshaperendergradientstroke",
       "name": "ISHShapeRenderGradientStroke",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動きます。パスに沿って、真っ黒から真っ白に変化するようになります。ここに、ColorRampを使用すると、自由なグラデーションが表現できます。つまり、ColorRampないとま���もに動きません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動きます。パスに沿って、真っ黒から真っ白に変化するようになります。ここに、ColorRampを使用すると、自由なグラデーションが表現できます。つまり、ColorRampないとまともに動きません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeRenderGradientStroke",
@@ -3802,7 +3802,7 @@
     {
       "id": "panko200-z-depthoffield",
       "name": "Z_DepthofField",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。カメラからのZ軸、もしくは、距離を使って、ピント距離と合致していない場合、アイテム全体にぼかしがかかります。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。カメラからのZ軸、もしくは、距離を使って、���ント距離と合致していない場合、アイテム全体にぼかしがかかります。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Z_DepthofField",
@@ -4167,7 +4167,7 @@
     {
       "id": "inuinu2022-ymm4objectlistplugin",
       "name": "YMM4ObjectListPlugin",
-      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
+      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選���・操作できるプラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4ObjectListPlugin",
@@ -4227,7 +4227,7 @@
     {
       "id": "megria-scarlet-antiphaseaudioeffect",
       "name": "AntiphaseAudioEffect",
-      "description": "音声ファイルの波形を逆位相化するプラグインです。 おまけで入力音声のサンプリングレート単位で遅延させるエフェクトも追加します。",
+      "description": "音声ファイルの波形を逆位相化するプラグインです。 おまけで入力音���のサンプリングレート単位で遅延させるエフェクトも追加します。",
       "author": "Megria-Scarlet",
       "authorUrl": "https://github.com/Megria-Scarlet",
       "repoUrl": "https://github.com/Megria-Scarlet/AntiphaseAudioEffect",
@@ -4339,7 +4339,7 @@
     {
       "id": "dolphin-kun-shuffletext",
       "name": "ShuffleText",
-      "description": "YMM4に映像エフェクト「シャッフルテキスト」「シャッフルテキストカラー」「テキストをシャッフルしながら登場退場」エフェクトを追加するプラグインです。",
+      "description": "YMM4に映像エフェクト「シャッフルテキスト」「シャッフルテキストカラー」「テキストをシ���ッフルしながら登場退場」エフェクトを追加するプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/ShuffleText",
