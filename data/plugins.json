@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:09:34.103Z",
+  "lastUpdated": "2026-12-21T22:27:35.958Z",
   "plugins": [
     {
       "id": "tebasaki-bsg-ymm4-fastpsd",
@@ -395,7 +395,7 @@
     {
       "id": "dolphin-kun-ymm43d",
       "name": "YMM43D",
-      "description": "YMMに3D空間を追加するツール・エフェクト・図形が���まれたプラグインです。",
+      "description": "YMMに3D空間を追加するツール・エフェクト・図形が含まれたプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/YMM43D",
@@ -647,7 +647,7 @@
     {
       "id": "benikazura-videochecker",
       "name": "VideoChecker",
-      "description": "映像アイテム(図形アイテムや動画アイテム等)の内部数値を調べることができるYMM4用のプラグインです。",
+      "description": "映像アイテム(図形アイテムや動画アイテム等)の内部数値を���べることができるYMM4用のプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/VideoChecker",
@@ -971,7 +971,7 @@
     {
       "id": "mine-tech-jp-ymm4raindrop",
       "name": "YMM4Raindrop",
-      "description": "YMM4用の非公式映像エフェクト「雫と拭痕」。曇りガラスの拭き取りと雨粒・雨だれ���表現します。",
+      "description": "YMM4用の非公式映像エフェクト「雫と拭痕」。曇りガラスの拭き取りと雨粒・雨だれを表現します。",
       "author": "Mine-Tech-JP",
       "authorUrl": "https://github.com/Mine-Tech-JP",
       "repoUrl": "https://github.com/Mine-Tech-JP/YMM4Raindrop",
@@ -1025,7 +1025,7 @@
     {
       "id": "panko200-previewenhancer",
       "name": "PreviewEnhancer",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり、かつそこまで軽量化にもならないので、あんまり使い道はありません。",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり、かつそこまで軽量化にもならないので、あんまり��い道はありません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PreviewEnhancer",
@@ -1079,7 +1079,7 @@
     {
       "id": "panko200-seededrandommovement",
       "name": "SeededRandomMovement",
-      "description": "YMM4で動くイージング追加プラグインです。シード付きランダム移動が追加されます。シードを指定することができるランダム移動方式です。",
+      "description": "YMM4で動くイージング追加プラグインです。シード付きランダム移���が追加されます。シードを指定することができるランダム移動方式です。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SeededRandomMovement",
@@ -1097,7 +1097,7 @@
     {
       "id": "panko200-reversemovementvalues",
       "name": "ReverseMovementValues",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。イージングにて値の反転を行うことができます。(イージングの���転ではないことに注意してください。)",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。イージングにて値の反転を行うことができます。(イージングの反転ではないことに注意してください。)",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ReverseMovementValues",
@@ -1133,7 +1133,7 @@
     {
       "id": "panko200-rampreviewpluginfixpatch",
       "name": "RamPreviewPluginFixPatch",
-      "description": "YMM4で動くツールプラグインの修正パッチプラグインです。幼虫 様のタドコロキャッシュに存在しない便利な機能を追加します。キャッシュする範囲の指定や、キャッシュを利用している時、プレビュー画面に赤枠を表示するなど。",
+      "description": "YMM4で動くツールプラグインの修正パッチプラグインです。幼虫 様のタドコロキャッシュに存在しない便利な機能を追加します。キャッシュする範囲の指定や、キャッシュを利用している時、プレビュー画面��赤枠を表示するなど。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/RamPreviewPluginFixPatch",
@@ -1151,7 +1151,7 @@
     {
       "id": "panko200-iterativemovementextension",
       "name": "IterativeMovementExtension",
-      "description": "YMM4で動くイージング追加プラグイ���です。反復移動（拡張）が追加され、位相、反復の仕方などが指定できます。",
+      "description": "YMM4で動くイージング追加プラグインです。反復移動（拡張）が追加され、位相、反復の仕方などが指定できます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/IterativeMovementExtension",
@@ -1250,9 +1250,9 @@
       "tags": [
         "映像エフェクト"
       ],
-      "stars": 9,
+      "stars": 10,
       "createdAt": "2025-01-26T01:57:23Z",
-      "lastUpdated": "2026-08-30T15:33:22Z",
+      "lastUpdated": "2026-12-21T13:17:37Z",
       "latestVersion": "v3.9",
       "license": "CC0-1.0"
     },
@@ -1700,9 +1700,9 @@
       "tags": [
         "ユーティリティ"
       ],
-      "stars": 0,
+      "stars": 1,
       "createdAt": "2026-06-23T07:59:19Z",
-      "lastUpdated": "2026-12-01T04:46:14Z",
+      "lastUpdated": "2026-12-21T21:02:55Z",
       "latestVersion": "v4.0.0",
       "license": "MIT"
     },
@@ -2150,7 +2150,7 @@
     {
       "id": "hakhatz2486-ymm4-subtitle-exporter",
       "name": "ymm4-subtitle-exporter",
-      "description": "YMM4プラグイン。動画のエンコード不要で、字幕ファイルを複数形式とキャラ名有無を選択して出力します。",
+      "description": "YMM4プラグイン。動画のエンコード不要で、字幕���ァイルを複数形式とキャラ名有無を選択して出力します。",
       "author": "hakhatz2486",
       "authorUrl": "https://github.com/hakhatz2486",
       "repoUrl": "https://github.com/hakhatz2486/ymm4-subtitle-exporter",
@@ -2204,7 +2204,7 @@
     {
       "id": "panko200-pathfolloweffect",
       "name": "PathFollowEffect",
-      "description": "YMM4で動く映像エフェクトプラグインです。パスに沿ってテキ���トを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
+      "description": "YMM4で動く映像エフェクトプラグインです。パスに沿ってテ���ストを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PathFollowEffect",
@@ -2588,14 +2588,14 @@
     {
       "id": "panko200-iyahon-shapecore",
       "name": "Iyahon_ShapeCore",
-      "description": "YMM$で動く映像エフェク��プラグインです。入力されたラスター画像を、無理やりベクター化して、そのベクター化されたデータに対して、処理を追加できます。コア以外のプラグインを入れなければ、意味を成しません。",
+      "description": "YMM$で動く映像エフェクトプラグインです。入力されたラスター画像を、無理やりベクター化して、そのベクター化されたデータに対して、処理を追加できます。コア以外のプラグインを入れなければ、意味を成しません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Iyahon_ShapeCore",
       "downloadUrl": "https://github.com/panko200/Iyahon_ShapeCore/releases/tag/v0.1.2",
-      "category": "other",
+      "category": "video-effect",
       "tags": [
-        "その他"
+        "映像エフェクト"
       ],
       "stars": 2,
       "createdAt": "2026-02-27T13:35:21Z",
@@ -2808,7 +2808,7 @@
     {
       "id": "panko200-fractonecorrection",
       "name": "FracToneCorrection",
-      "description": "YMM4で動く映像エフェクトプラグインです。色調補正に関して、もしRGBHSVLのそれぞれ値にて、最大値に達してしまっ��場合、再度最小値から繰り返す色調補正のプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。色調補正に関して、もしRGBHSVLのそれぞれ値にて、最大値に達してしまった場合、再度最小値から繰り返す色調補正のプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/FracToneCorrection",
@@ -2918,14 +2918,14 @@
     {
       "id": "dolphin-kun-scopemonitortool",
       "name": "ScopeMonitorTool",
-      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラフ化して可視化できるツールプラグインを追加します。",
+      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラフ化して可視化できる���ールプラグインを追加します。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool",
       "downloadUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool/releases/tag/v1.0.0",
-      "category": "utility",
+      "category": "other",
       "tags": [
-        "ユーティリティ"
+        "その他"
       ],
       "stars": 2,
       "createdAt": "2025-12-20T10:17:58Z",
@@ -3098,7 +3098,7 @@
     {
       "id": "panko200-pseudodepthoffield",
       "name": "PseudoDepthofField",
-      "description": "YMM4で動く映像エフェクトプラグインです。画像から、AIを使用して深度を推定し、その深度マップを使って、ぼかしを���ける範囲を指定し、被写界深度的な効果を生み出せるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。画像から、AIを使用して深度を推定し、その深度マップを使って、ぼかしをかける範囲を指定し、被写界深度的な効果を生み出せるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PseudoDepthofField",
@@ -3297,7 +3297,7 @@
     {
       "id": "panko200-timelineart",
       "name": "TimelineArt",
-      "description": "YMM$で動くツールプラグインです。エイプリルフールプラグインです。ツールを追加し、��像を入力することで、タイムライン上にその画像を表現することができるようになります。",
+      "description": "YMM$で動くツールプラグインです。エイプリルフールプラグインです。ツールを追加し、画像を入力することで、タイムライン上にその画像を表現することができるようになります。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/TimelineArt",
@@ -3315,7 +3315,7 @@
     {
       "id": "panko200-ymm4-ntsc-rs",
       "name": "YMM4_ntsc-rs",
-      "description": "YMM4で動く映像エフェクトプラグインです。ntsc-rsを利用して���VHS風の加工をすることができるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ntsc-rsを利用して、VHS風の加工をすることができるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/YMM4_ntsc-rs",
@@ -3370,7 +3370,7 @@
     {
       "id": "modurili-imageoverlay",
       "name": "ImageOverlay",
-      "description": "映像エフェクトで画像・動画を挿入することができるYMM4プラ���イン",
+      "description": "映像エフェクトで画像・動画を挿入することができるYMM4プラグイン",
       "author": "modurili",
       "authorUrl": "https://github.com/modurili",
       "repoUrl": "https://github.com/modurili/ImageOverlay",
@@ -3388,7 +3388,7 @@
     {
       "id": "panko200-ymm4simplegraphingfunctions",
       "name": "YMM4SimpleGraphingfunctions",
-      "description": "YMM4で動く図形プラグインです。関数を入力すると、グラフが描画されます。��いぶ無理やりですが、変数にも対応しています。",
+      "description": "YMM4で動く図形プラグインです。関数を入力すると、グラフが描画されます。だいぶ無理やりですが、変数にも対応しています。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/YMM4SimpleGraphingfunctions",
@@ -3424,7 +3424,7 @@
     {
       "id": "panko200-pseudo3dline",
       "name": "Pseudo3DLine",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、立体的な線を引くことが出来る映像エフェクトです。図形アイテムでないのは���アイテム側から、カメラ値を使う方法がわからなかったからです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、立体的な線を引くことが出来る映像エフェクトです。図形アイテムでないのは、アイテム側から、カメラ値を使う方法がわからなかったからです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Pseudo3DLine",
@@ -3568,7 +3568,7 @@
     {
       "id": "panko200-ishshapemodifieroffsetpaths",
       "name": "ISHShapeModifierOffsetPaths",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパスのオフセットを再現しようとし��した。パスを保ったまま、線の内側・外側へ均等に拡大または縮小した新しいパスを生成する機能です。らしいです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパスのオフセットを再現しようとしました。パスを保ったまま、線の内側・外側へ均等に拡大または縮小した新しいパスを生成する機能です。らしいです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierOffsetPaths",
@@ -3586,7 +3586,7 @@
     {
       "id": "panko200-ishshapemodifierpuckerbloat",
       "name": "ISHShapeModifierPuckerBloat",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注���してください。普通に簡易パンク・膨張2使ってください",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierPuckerBloat",
@@ -3640,14 +3640,14 @@
     {
       "id": "panko200-ishshapemodifierzigzag",
       "name": "ISHShapeModifierZigZag",
-      "description": "YMM4で動く映像エフェクトプ���グインです。ISHコアを前提プラグインとして動作します。Aeのジグザグを再現しようとしたものです。つまり、パスをジグザグに変形する機能です。",
+      "description": "YMM4で動く映像エフェク���プラグインです。ISHコアを前提プラグインとして動作します。Aeのジグザグを再現しようとしたものです。つまり、パスをジグザグに変形する機能です。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierZigZag",
       "downloadUrl": "https://github.com/panko200/ISHShapeModifierZigZag/releases/tag/v0.1.0",
-      "category": "video-effect",
+      "category": "other",
       "tags": [
-        "映像エフェクト"
+        "その他"
       ],
       "stars": 0,
       "createdAt": "2026-02-27T13:48:37Z",
@@ -3676,14 +3676,14 @@
     {
       "id": "panko200-ishshaperenderrepeater",
       "name": "ISHShapeRenderRepeater",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのリピーターを再現しようとしました。が、あんまりいい感じにできませんでした。",
+      "description": "YMM4で動く映像エフェク��プラグインです。ISHコアを前提プラグインとして動作します。Aeのリピーターを再現しようとしました。が、あんまりいい感じにできませんでした。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeRenderRepeater",
       "downloadUrl": "https://github.com/panko200/ISHShapeRenderRepeater/releases/tag/v0.1.0",
-      "category": "video-effect",
+      "category": "other",
       "tags": [
-        "映像エフェクト"
+        "その他"
       ],
       "stars": 0,
       "createdAt": "2026-02-27T13:46:44Z",
@@ -3802,7 +3802,7 @@
     {
       "id": "panko200-z-depthoffield",
       "name": "Z_DepthofField",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。カメラからのZ軸、もしくは、距離を使って、���ント距離と合致していない場合、アイテム全体にぼかしがかかります。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用します。カメラからのZ軸、もしくは、距離を使って、ピント距離と合致していない場合、アイテム全体にぼかしがかかります。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Z_DepthofField",
@@ -4148,7 +4148,7 @@
     {
       "id": "inuinu2022-ymm4tableshapeplugin",
       "name": "YMM4TableShapePlugin",
-      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形プラグインです。",
+      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形���ラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4TableShapePlugin",
@@ -4167,7 +4167,7 @@
     {
       "id": "inuinu2022-ymm4objectlistplugin",
       "name": "YMM4ObjectListPlugin",
-      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選���・操作できるプラグインです。",
+      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4ObjectListPlugin",
@@ -4227,7 +4227,7 @@
     {
       "id": "megria-scarlet-antiphaseaudioeffect",
       "name": "AntiphaseAudioEffect",
-      "description": "音声ファイルの波形を逆位相化するプラグインです。 おまけで入力音���のサンプリングレート単位で遅延させるエフェクトも追加します。",
+      "description": "音声ファイルの波形を逆位相化するプラグインです。 おまけで入力音声のサンプリングレート単位で遅延させるエフェクトも追加します。",
       "author": "Megria-Scarlet",
       "authorUrl": "https://github.com/Megria-Scarlet",
       "repoUrl": "https://github.com/Megria-Scarlet/AntiphaseAudioEffect",
@@ -4339,7 +4339,7 @@
     {
       "id": "dolphin-kun-shuffletext",
       "name": "ShuffleText",
-      "description": "YMM4に映像エフェクト「シャッフルテキスト」「シャッフルテキストカラー」「テキストをシ���ッフルしながら登場退場」エフェクトを追加するプラグインです。",
+      "description": "YMM4に映像エフェクト「シャッフルテキスト」「シャッフルテキストカラー」「テキストをシャッフルしながら登場退場」エフェクトを追加するプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/ShuffleText",
