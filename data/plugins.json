@@ -1,6 +1,44 @@
 {
-  "lastUpdated": "2026-12-22T20:45:21.497Z",
+  "lastUpdated": "2026-12-23T20:31:17.479Z",
   "plugins": [
+    {
+      "id": "tarutaru247-ymm4-with-ai",
+      "name": "YMM4-with-AI",
+      "description": "ゆっくりMovieMaker4��同じ編集画面を、ユーザーとAIが一緒に操作するためのWindows用非公式プラグイン",
+      "author": "tarutaru247",
+      "authorUrl": "https://github.com/tarutaru247",
+      "repoUrl": "https://github.com/tarutaru247/YMM4-with-AI",
+      "downloadUrl": "https://github.com/tarutaru247/YMM4-with-AI/releases",
+      "category": "other",
+      "tags": [
+        "その他",
+        "ai",
+        "ai-agent"
+      ],
+      "stars": 5,
+      "createdAt": "2026-12-08T05:20:50Z",
+      "lastUpdated": "2026-12-18T15:39:30Z",
+      "latestVersion": "",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "dolphin-kun-scopemonitortool",
+      "name": "ScopeMonitorTool",
+      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラフ化して可視化できるツールプラグインを追加します。",
+      "author": "Dolphin-kun",
+      "authorUrl": "https://github.com/Dolphin-kun",
+      "repoUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool",
+      "downloadUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool/releases/tag/v2.0.0",
+      "category": "utility",
+      "tags": [
+        "ユーティリティ"
+      ],
+      "stars": 2,
+      "createdAt": "2025-12-20T10:17:58Z",
+      "lastUpdated": "2026-12-01T05:00:58Z",
+      "latestVersion": "v2.0.0",
+      "license": "MIT"
+    },
     {
       "id": "dolphin-kun-encodenavi",
       "name": "EncodeNavi",
@@ -36,16 +74,16 @@
         "aviutl2-plugin",
         "exedit"
       ],
-      "stars": 0,
+      "stars": 1,
       "createdAt": "2026-10-26T21:56:28Z",
-      "lastUpdated": "2026-12-10T00:18:08Z",
+      "lastUpdated": "2026-12-23T12:14:36Z",
       "latestVersion": "v0.7.3",
       "license": "GPL-3.0"
     },
     {
       "id": "tebasaki-bsg-ymm4-fastpsd",
       "name": "YMM4-FastPSD",
-      "description": "YMM4標準のPSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,���!」,「:flip」のルールに対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
+      "description": "YMM4標準のPSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,「!」,「:flip」のルールに対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
       "author": "tebasaki-bsg",
       "authorUrl": "https://github.com/tebasaki-bsg",
       "repoUrl": "https://github.com/tebasaki-bsg/YMM4-FastPSD",
@@ -187,26 +225,6 @@
       "license": ""
     },
     {
-      "id": "tarutaru247-ymm4-with-ai",
-      "name": "YMM4-with-AI",
-      "description": "ゆっくりMovieMaker4の同じ編集画面を、ユーザーとAIが一緒に操作するためのWindows用非公式プラグイン",
-      "author": "tarutaru247",
-      "authorUrl": "https://github.com/tarutaru247",
-      "repoUrl": "https://github.com/tarutaru247/YMM4-with-AI",
-      "downloadUrl": "https://github.com/tarutaru247/YMM4-with-AI/releases",
-      "category": "other",
-      "tags": [
-        "その他",
-        "ai",
-        "ai-agent"
-      ],
-      "stars": 5,
-      "createdAt": "2026-12-08T05:20:50Z",
-      "lastUpdated": "2026-12-18T15:39:30Z",
-      "latestVersion": "",
-      "license": "NOASSERTION"
-    },
-    {
       "id": "sola5866-ymm4colormanagementplugin",
       "name": "YMM4ColorManagementPlugin",
       "description": "YMM4にカラーマネジメント機能を追加するプラグインです。",
@@ -227,7 +245,7 @@
     {
       "id": "scpgamerscp-ymm4mcp",
       "name": "ymm4MCP",
-      "description": "ゆっくりムービーメーカー4のMCPです。将来的にはゆっくり動画を全自動で作れるようにしたいです。",
+      "description": "ゆっくりムービーメーカー4のMCPです。将来的にはゆっくり動画を全自動で作れるよ��にしたいです。",
       "author": "SCPgamerscp",
       "authorUrl": "https://github.com/SCPgamerscp",
       "repoUrl": "https://github.com/SCPgamerscp/ymm4MCP",
@@ -248,7 +266,7 @@
     {
       "id": "leftcontroller0518-elasticbeziereasing",
       "name": "ElasticBezierEasing",
-      "description": "エラスティックベジェを簡単にできるやつ。",
+      "description": "エラスティックベジェを���単にできるやつ。",
       "author": "leftcontroller0518",
       "authorUrl": "https://github.com/leftcontroller0518",
       "repoUrl": "https://github.com/leftcontroller0518/ElasticBezierEasing",
@@ -557,7 +575,7 @@
     {
       "id": "benikazura-pseudoopacityeffect",
       "name": "PseudoOpacityEffect",
-      "description": "裏面に単色���画像を重ねながら不透明度を調整できるエフェクトを追加するプラグインです。",
+      "description": "裏面に単色化画像を重ねながら不透明度を調整できるエフェクトを追加するプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/PseudoOpacityEffect",
@@ -1025,7 +1043,7 @@
     {
       "id": "panko200-previewenhancer",
       "name": "PreviewEnhancer",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり、かつそこまで軽量化���もならないので、あんまり使い道はありません。",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。プレビューの解像度を変更することにより、描画そのものや、計算の処理を削ることができます。が、その分、まともに描画されなくなり、かつそこまで軽量化にもならないので、あんまり使い道はありません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PreviewEnhancer",
@@ -1043,7 +1061,7 @@
     {
       "id": "panko200-iyahon-d3d11renderer-core",
       "name": "Iyahon_D3D11Renderer_Core",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。D3D11を利用して、YMM4の基本2D描画のところを、重ね合わせなども考慮したガチ3D描画ができるようになります。ObjLoaderの3Dモデルも読み込むこともでき、照明の追加、影(試験的機能)の追加もされています。",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。D3D11を利用して、YMM4の基本2D描画のところを、重ね合わせなども考慮したガチ3D描画��できるようになります。ObjLoaderの3Dモデルも読み込むこともでき、照明の追加、影(試験的機能)の追加もされています。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Iyahon_D3D11Renderer_Core",
@@ -1115,7 +1133,7 @@
     {
       "id": "panko200-persegmenteasing",
       "name": "PerSegmentEasing",
-      "description": "YMM4にて動作するイージング拡張プラグインです。中間点ごとにイージングを変更することができます。イージングの種類自体を追加するので、どのパラメータに対しても中間点ごとにイージングを変更することができます。無理やりな実装なため、jsonが新規に作成されます。",
+      "description": "YMM4にて動作する��ージング拡張プラグインです。中間点ごとにイージングを変更することができます。イージングの種類自体を追加するので、どのパラメータに対しても中間点ごとにイージングを変更することができます。無理やりな実装なため、jsonが新規に作成されます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PerSegmentEasing",
@@ -1191,7 +1209,7 @@
       "author": "MonochromePenguin",
       "authorUrl": "https://github.com/MonochromePenguin",
       "repoUrl": "https://github.com/MonochromePenguin/PublicValue",
-      "downloadUrl": "https://github.com/MonochromePenguin/PublicValue/releases/tag/v1.2.3",
+      "downloadUrl": "https://github.com/MonochromePenguin/PublicValue/releases/tag/v1.2.4",
       "category": "other",
       "tags": [
         "その他"
@@ -1199,7 +1217,7 @@
       "stars": 0,
       "createdAt": "2026-11-27T07:37:29Z",
       "lastUpdated": "2026-11-27T22:00:59Z",
-      "latestVersion": "v1.2.3",
+      "latestVersion": "v1.2.4",
       "license": "MIT"
     },
     {
@@ -1948,7 +1966,7 @@
     {
       "id": "leftcontroller0518-turbulentdisplace",
       "name": "TurbulentDisplace",
-      "description": "YMM4プラグイン、タービュレントディスプレイスです。映像、画像をランダムに歪ませます。",
+      "description": "YMM4プラグイン、ター���ュレントディスプレイスです。映像、画像をランダムに歪ませます。",
       "author": "leftcontroller0518",
       "authorUrl": "https://github.com/leftcontroller0518",
       "repoUrl": "https://github.com/leftcontroller0518/TurbulentDisplace",
@@ -2150,7 +2168,7 @@
     {
       "id": "hakhatz2486-ymm4-subtitle-exporter",
       "name": "ymm4-subtitle-exporter",
-      "description": "YMM4プラグイン。動画のエンコード不要で、字幕ファイルを複数形式とキャラ名有無を選択して出力します。",
+      "description": "YMM4プラグイン。動画のエンコ���ド不要で、字幕ファイルを複数形式とキャラ名有無を選択して出力します。",
       "author": "hakhatz2486",
       "authorUrl": "https://github.com/hakhatz2486",
       "repoUrl": "https://github.com/hakhatz2486/ymm4-subtitle-exporter",
@@ -2772,7 +2790,7 @@
     {
       "id": "panko200-sam3dobjectsplugin",
       "name": "SAM3DObjectsPlugin",
-      "description": "YMM4で動くツールプラグインです。SAM3Dを使って画像から、3Dモ���ルを作れるプラグインです。OBJLoaderが入っていれば、自動配置することも可能です。",
+      "description": "YMM4で動くツールプラグインです。SAM3Dを使って画像から、3Dモデルを作れるプラグインです。OBJLoaderが入っていれば、自動配置することも可能です。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/SAM3DObjectsPlugin",
@@ -2913,24 +2931,6 @@
       "createdAt": "2025-10-27T13:16:20Z",
       "lastUpdated": "2026-06-23T08:06:13Z",
       "latestVersion": "v2.0.0",
-      "license": "MIT"
-    },
-    {
-      "id": "dolphin-kun-scopemonitortool",
-      "name": "ScopeMonitorTool",
-      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラフ化して可視化できるツールプラグイ��を追加します。",
-      "author": "Dolphin-kun",
-      "authorUrl": "https://github.com/Dolphin-kun",
-      "repoUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool",
-      "downloadUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool/releases/tag/v1.0.0",
-      "category": "utility",
-      "tags": [
-        "ユーティリティ"
-      ],
-      "stars": 2,
-      "createdAt": "2025-12-20T10:17:58Z",
-      "lastUpdated": "2026-12-01T05:00:58Z",
-      "latestVersion": "v1.0.0",
       "license": "MIT"
     },
     {
@@ -3134,7 +3134,7 @@
     {
       "id": "tanazun-linemarcheffect",
       "name": "LineMarchEffect",
-      "description": "YMM4 ライン行進エフェクトプラグイン",
+      "description": "YMM4 ライン行進エフェクトプラ���イン",
       "author": "tanazun",
       "authorUrl": "https://github.com/tanazun",
       "repoUrl": "https://github.com/tanazun/LineMarchEffect",
@@ -3152,7 +3152,7 @@
     {
       "id": "panko200-particles3d",
       "name": "Particles3D",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ��を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Particles3D",
@@ -3424,7 +3424,7 @@
     {
       "id": "panko200-pseudo3dline",
       "name": "Pseudo3DLine",
-      "description": "YMM4で動く映像エフェクトプラグインです。��メラ値を使用して、立体的な線を引くことが出来る映像エフェクトです。図形アイテムでないのは、アイテム側から、カメラ値を使う方法がわからなかったからです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、立体的な線を引くことが出来る映像エフェクトです。図形アイテムでないのは、アイテム側から、カメラ値を使う方法がわからなかったからです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Pseudo3DLine",
@@ -3532,7 +3532,7 @@
     {
       "id": "panko200-ymm4-ffmosh",
       "name": "YMM4_ffMosh",
-      "description": "YMM4で動くツ��ルプラグインです。ffglitchを使って、動画データを破壊して、データモッシュを発生させます。",
+      "description": "YMM4で動くツールプラグインです。ffglitchを使って、動画データを破壊して、データモッシュを発生させます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/YMM4_ffMosh",
@@ -4056,7 +4056,7 @@
     {
       "id": "haisangames813-fillerclippingplugin",
       "name": "FillerClippingPlugin",
-      "description": "分断と間詰め、分断後の移動ができるエフェクトを追加するプラ���イン",
+      "description": "分断と間詰め、分断後の移動ができるエフェクトを追加するプラグイン",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/FillerClippingPlugin",
@@ -4167,7 +4167,7 @@
     {
       "id": "inuinu2022-ymm4objectlistplugin",
       "name": "YMM4ObjectListPlugin",
-      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
+      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選���・操作できるプラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4ObjectListPlugin",
@@ -4227,7 +4227,7 @@
     {
       "id": "megria-scarlet-antiphaseaudioeffect",
       "name": "AntiphaseAudioEffect",
-      "description": "音声ファイルの波形を逆位相化するプラグインです。 おまけで入力音声のサンプリングレート単位で遅延させるエフェクトも追加します。",
+      "description": "音声ファイルの波形を逆位相化するプラグインです。 おまけで入力音���のサンプリングレート単位で遅延させるエフェクトも追加します。",
       "author": "Megria-Scarlet",
       "authorUrl": "https://github.com/Megria-Scarlet",
       "repoUrl": "https://github.com/Megria-Scarlet/AntiphaseAudioEffect",
