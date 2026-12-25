@@ -1,10 +1,87 @@
 {
-  "lastUpdated": "2026-12-24T20:32:19.025Z",
+  "lastUpdated": "2026-12-25T20:29:12.130Z",
   "plugins": [
+    {
+      "id": "tetra-te-ratiocropeffect",
+      "name": "RatioCropEffect",
+      "description": "比率で指定するクリッピングエフェクト",
+      "author": "tetra-te",
+      "authorUrl": "https://github.com/tetra-te",
+      "repoUrl": "https://github.com/tetra-te/RatioCropEffect",
+      "downloadUrl": "https://github.com/tetra-te/RatioCropEffect/releases/tag/v1.2",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 2,
+      "createdAt": "2025-02-12T14:57:39Z",
+      "lastUpdated": "2026-03-15T01:59:03Z",
+      "latestVersion": "v1.2",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "panko200-iyahon-d3d11renderer-core",
+      "name": "Iyahon_D3D11Renderer_Core",
+      "description": "YMM4で動く既存機能に機能追加するプラグインです。D3D11を利用して、YMM4の基本2D描画のところを、重ね合わせなども考慮したガチ3D描画ができるようになります。ObjLoaderの3Dモデルも読み込むこともでき、照明の追加、影(試験的機能)の追加もされています。",
+      "author": "panko200",
+      "authorUrl": "https://github.com/panko200",
+      "repoUrl": "https://github.com/panko200/Iyahon_D3D11Renderer_Core",
+      "downloadUrl": "https://github.com/panko200/Iyahon_D3D11Renderer_Core/releases/tag/B1",
+      "category": "utility",
+      "tags": [
+        "ユーティリティ"
+      ],
+      "stars": 1,
+      "createdAt": "2026-04-21T11:20:14Z",
+      "lastUpdated": "2026-11-30T23:33:35Z",
+      "latestVersion": "B1",
+      "license": "MIT"
+    },
+    {
+      "id": "monochromepenguin-previewcontainervideoeffect",
+      "name": "PreviewContainerVideoEffect",
+      "description": "プレビュー時と出力時で異なる映像エフェクトを適用する映像エフェクトプラグインです。",
+      "author": "MonochromePenguin",
+      "authorUrl": "https://github.com/MonochromePenguin",
+      "repoUrl": "https://github.com/MonochromePenguin/PreviewContainerVideoEffect",
+      "downloadUrl": "https://github.com/MonochromePenguin/PreviewContainerVideoEffect/releases/tag/v1.0.0",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 0,
+      "createdAt": "2026-12-25T10:11:27Z",
+      "lastUpdated": "2026-12-25T10:17:13Z",
+      "latestVersion": "v1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "zexium-org-madoka",
+      "name": "madoka",
+      "description": "Launcher for video editor.",
+      "author": "zexium-org",
+      "authorUrl": "https://github.com/zexium-org",
+      "repoUrl": "https://github.com/zexium-org/madoka",
+      "downloadUrl": "https://github.com/zexium-org/madoka/releases/tag/v0.7.4",
+      "category": "other",
+      "tags": [
+        "その他",
+        "aviutl",
+        "aviutl-plugin",
+        "aviutl2",
+        "aviutl2-plugin",
+        "exedit"
+      ],
+      "stars": 1,
+      "createdAt": "2026-10-26T21:56:28Z",
+      "lastUpdated": "2026-12-24T22:30:44Z",
+      "latestVersion": "v0.7.4",
+      "license": "GPL-3.0"
+    },
     {
       "id": "tebasaki-bsg-ymm4-fastpsd",
       "name": "YMM4-FastPSD",
-      "description": "YMM4標準���PSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,「!」,「:flip」のルールに対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
+      "description": "YMM4標準のPSD立ち絵を高速化・高機能化したもの。PSDToolKitの「*」,「!」,「:flip」のルールに対応したほか、プリセット機能も追加。目パチ、口パク、母音口パク対応。",
       "author": "tebasaki-bsg",
       "authorUrl": "https://github.com/tebasaki-bsg",
       "repoUrl": "https://github.com/tebasaki-bsg/YMM4-FastPSD",
@@ -38,29 +115,6 @@
       "license": "MIT"
     },
     {
-      "id": "zexium-org-madoka",
-      "name": "madoka",
-      "description": "Launcher for AviUtl (ExEdit0 & 2), YMM4, and NeoUtl.",
-      "author": "zexium-org",
-      "authorUrl": "https://github.com/zexium-org",
-      "repoUrl": "https://github.com/zexium-org/madoka",
-      "downloadUrl": "https://github.com/zexium-org/madoka/releases/tag/v0.7.3",
-      "category": "other",
-      "tags": [
-        "その他",
-        "aviutl",
-        "aviutl-plugin",
-        "aviutl2",
-        "aviutl2-plugin",
-        "exedit"
-      ],
-      "stars": 1,
-      "createdAt": "2026-10-26T21:56:28Z",
-      "lastUpdated": "2026-12-23T12:14:36Z",
-      "latestVersion": "v0.7.3",
-      "license": "GPL-3.0"
-    },
-    {
       "id": "tarutaru247-ymm4-with-ai",
       "name": "YMM4-with-AI",
       "description": "ゆっくりMovieMaker4の同じ編集画面を、ユーザーとAIが一緒に操作するためのWindows用非公式プラグイン",
@@ -74,9 +128,9 @@
         "ai",
         "ai-agent"
       ],
-      "stars": 5,
+      "stars": 6,
       "createdAt": "2026-12-08T05:20:50Z",
-      "lastUpdated": "2026-12-18T15:39:30Z",
+      "lastUpdated": "2026-12-25T08:51:24Z",
       "latestVersion": "",
       "license": "NOASSERTION"
     },
@@ -101,7 +155,7 @@
     {
       "id": "dolphin-kun-scopemonitortool",
       "name": "ScopeMonitorTool",
-      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラフ化して可視化できるツールプラグインを追加します。",
+      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラ���化して可視化できるツールプラグインを追加します。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool",
@@ -881,7 +935,7 @@
     {
       "id": "benikazura-texttemplate",
       "name": "TextTemplate",
-      "description": "文字装飾をテンプレートとして保存し、ワンクリックでワンクリックで呼び出せるプラグインです。",
+      "description": "文字装飾をテンプレートとして保存し、ワンクリックで��ンクリックで呼び出せるプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/TextTemplate",
@@ -1077,24 +1131,6 @@
       "license": "MIT"
     },
     {
-      "id": "panko200-iyahon-d3d11renderer-core",
-      "name": "Iyahon_D3D11Renderer_Core",
-      "description": "YMM4で動く既存機能に機能追加するプラグインです。D3D11を利用して、YMM4の基本2D描画のところを、重ね合わせなども考慮したガチ3D描画ができるようになります。ObjLoaderの3Dモデルも読み込むこともでき、照明の追加、影(試験的機能)の追加もされています。",
-      "author": "panko200",
-      "authorUrl": "https://github.com/panko200",
-      "repoUrl": "https://github.com/panko200/Iyahon_D3D11Renderer_Core",
-      "downloadUrl": "https://github.com/panko200/Iyahon_D3D11Renderer_Core/releases/tag/A6.3",
-      "category": "utility",
-      "tags": [
-        "ユーティリティ"
-      ],
-      "stars": 1,
-      "createdAt": "2026-04-21T11:20:14Z",
-      "lastUpdated": "2026-11-30T23:33:35Z",
-      "latestVersion": "A6.3",
-      "license": "MIT"
-    },
-    {
       "id": "panko200-easy3dpreview",
       "name": "Easy3DPreview",
       "description": "YMM4で動くツールプラグインです。3D空間をほぼマウス操作のみで簡単に見ることができ、3D空間での位置関係を簡単に把握することができるプラグインです。",
@@ -1178,9 +1214,9 @@
       "tags": [
         "ユーティリティ"
       ],
-      "stars": 0,
+      "stars": 1,
       "createdAt": "2026-07-22T16:04:08Z",
-      "lastUpdated": "2026-12-04T04:12:40Z",
+      "lastUpdated": "2026-12-25T07:29:21Z",
       "latestVersion": "v1.1.1",
       "license": "MIT"
     },
@@ -2092,7 +2128,7 @@
     {
       "id": "dolphin-kun-lyricmotion",
       "name": "LyricMotion",
-      "description": "YMM4のリリックモーションしながら登���退場プラグインです。",
+      "description": "YMM4のリリックモーションしながら登場退場プラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/LyricMotion",
@@ -2240,7 +2276,7 @@
     {
       "id": "panko200-pathfolloweffect",
       "name": "PathFollowEffect",
-      "description": "YMM4で動く映像エフェクトプラグインです。パスに沿ってテキストを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
+      "description": "YMM4で動く映像エフェクトプラグ��ンです。パスに沿ってテキストを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PathFollowEffect",
@@ -2351,7 +2387,7 @@
     {
       "id": "panko200-vectormelt",
       "name": "VectorMelt",
-      "description": "YMM4で動く��像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームのみを変更してぐちゃぐちゃに崩します。",
+      "description": "YMM4で動く映像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームのみを変更してぐちゃぐちゃに崩します。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/VectorMelt",
@@ -2516,7 +2552,7 @@
     {
       "id": "haisangames813-cropzoomeffect",
       "name": "CropZoomEffect",
-      "description": "領域内で拡大縮小や移動ができるプラグインです",
+      "description": "領域���で拡大縮小や移動ができるプラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/CropZoomEffect",
@@ -2990,7 +3026,7 @@
     {
       "id": "panko200-iyahon-texturemap",
       "name": "Iyahon_TextureMap",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、ノーマルマ���プ、深度マップなどをアイテムにかけて、3D的な描画ができるようになるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、ノーマルマップ、深度マップなどをアイテムにかけて、3D的な描画ができるようになるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Iyahon_TextureMap",
@@ -3296,7 +3332,7 @@
     {
       "id": "bluemistel-katasumicapture",
       "name": "KatasumiCapture",
-      "description": "デスクトップ上��任意の範囲を矩形選択し、クリップボードへコピーするか、タイムラインへ画像として貼り付けるYMM4プラグイン",
+      "description": "デスクトップ上の任意の範囲を矩形選択し、クリップボードへコピーするか、タイムラインへ画像として貼り付けるYMM4プラグイン",
       "author": "bluemistel",
       "authorUrl": "https://github.com/bluemistel",
       "repoUrl": "https://github.com/bluemistel/KatasumiCapture",
@@ -3566,24 +3602,6 @@
       "license": "GPL-3.0"
     },
     {
-      "id": "tetra-te-ratiocropeffect",
-      "name": "RatioCropEffect",
-      "description": "比率で指定するクリッピングエフェクト",
-      "author": "tetra-te",
-      "authorUrl": "https://github.com/tetra-te",
-      "repoUrl": "https://github.com/tetra-te/RatioCropEffect",
-      "downloadUrl": "https://github.com/tetra-te/RatioCropEffect/releases/tag/v1.2",
-      "category": "video-effect",
-      "tags": [
-        "映像エフェクト"
-      ],
-      "stars": 2,
-      "createdAt": "2025-02-12T14:57:39Z",
-      "lastUpdated": "2026-03-15T01:59:03Z",
-      "latestVersion": "v1.2",
-      "license": "CC0-1.0"
-    },
-    {
       "id": "panko200-ishshapemodifieroffsetpaths",
       "name": "ISHShapeModifierOffsetPaths",
       "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパスのオフセットを再現しようとしました。パスを保ったまま、線の内側・外側へ均等に拡大または縮小した新しいパスを生成する機能です。らしいです。",
@@ -3604,7 +3622,7 @@
     {
       "id": "panko200-ishshapemodifierpuckerbloat",
       "name": "ISHShapeModifierPuckerBloat",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点に���いては注意してください。普通に簡易パンク・膨張2使ってください",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierPuckerBloat",
@@ -3640,7 +3658,7 @@
     {
       "id": "panko200-ishshapemodifierwiggle",
       "name": "ISHShapeModifierWiggle",
-      "description": "YMM4で動く映像エフェクト��ラグインです。ISHコアを前提プラグインとして動作します。Aeのウィグルを再現しようとしたものです。が、あまりいい出来ではありません。",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのウィグルを再現しようとしたものです。が、あまりいい出来ではありません。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierWiggle",
@@ -3730,7 +3748,7 @@
     {
       "id": "panko200-ishshaperendervegas",
       "name": "ISHShapeRenderVegas",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのベガスのようなエフェクト。つまり、パスに沿ってネオンのようなライトを作成できます",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのベガスのよう���エフェクト。つまり、パスに沿ってネオンのようなライトを作成できます",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeRenderVegas",
@@ -3964,7 +3982,7 @@
     {
       "id": "panko200-lightweightoutline",
       "name": "Lightweightoutline",
-      "description": "YMM4で動く映像エフェクトプラグインです。軽量化された縁取り。でしたが、現在はYMM4公式の縁取りが軽量化されており、このプラグインを使う理由はなくなりました。",
+      "description": "YMM4で動く映像エフェクトプラグインです。軽量化された縁取り。で��たが、現在はYMM4公式の縁取りが軽量化されており、このプラグインを使う理由はなくなりました。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Lightweightoutline",
@@ -4166,7 +4184,7 @@
     {
       "id": "inuinu2022-ymm4tableshapeplugin",
       "name": "YMM4TableShapePlugin",
-      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形プラグインです。",
+      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を���ける図形プラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4TableShapePlugin",
@@ -4185,7 +4203,7 @@
     {
       "id": "inuinu2022-ymm4objectlistplugin",
       "name": "YMM4ObjectListPlugin",
-      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオ���ジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
+      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4ObjectListPlugin",
@@ -4245,7 +4263,7 @@
     {
       "id": "megria-scarlet-antiphaseaudioeffect",
       "name": "AntiphaseAudioEffect",
-      "description": "音声ファイルの波形��逆位相化するプラグインです。 おまけで入力音声のサンプリングレート単位で遅延させるエフェクトも追加します。",
+      "description": "音声ファイルの波形を逆位相化するプラグインです。 おまけで入力音声のサンプリングレート単位で遅延させるエフェクトも追加します。",
       "author": "Megria-Scarlet",
       "authorUrl": "https://github.com/Megria-Scarlet",
       "repoUrl": "https://github.com/Megria-Scarlet/AntiphaseAudioEffect",
