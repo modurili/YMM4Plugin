@@ -1,6 +1,78 @@
 {
-  "lastUpdated": "2026-12-25T20:29:12.130Z",
+  "lastUpdated": "2026-12-26T19:20:50.807Z",
   "plugins": [
+    {
+      "id": "bluemistel-ymm4-marugototachie",
+      "name": "YMM4-MarugotoTachie",
+      "description": "動く立ち絵もPSD立ち絵も、1つのキャラ設定で管理できる立ち絵プラグイン「Marugoto」",
+      "author": "bluemistel",
+      "authorUrl": "https://github.com/bluemistel",
+      "repoUrl": "https://github.com/bluemistel/YMM4-MarugotoTachie",
+      "downloadUrl": "https://github.com/bluemistel/YMM4-MarugotoTachie/releases/tag/v0.1.0",
+      "category": "utility",
+      "tags": [
+        "ユーティリティ"
+      ],
+      "stars": 0,
+      "createdAt": "2026-12-26T01:41:50Z",
+      "lastUpdated": "2026-12-26T06:07:30Z",
+      "latestVersion": "v0.1.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "manju-summoner-yukkurimoviemaker-plugin-community",
+      "name": "YukkuriMovieMaker.Plugin.Community",
+      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプラグインはYMM4にデフォルトで組み込まれます。",
+      "author": "manju-summoner",
+      "authorUrl": "https://github.com/manju-summoner",
+      "repoUrl": "https://github.com/manju-summoner/YukkuriMovieMaker.Plugin.Community",
+      "downloadUrl": "https://github.com/manju-summoner/YukkuriMovieMaker.Plugin.Community/releases",
+      "category": "utility",
+      "tags": [
+        "ユーティリティ"
+      ],
+      "stars": 32,
+      "createdAt": "2024-05-28T09:50:34Z",
+      "lastUpdated": "2026-11-18T07:46:50Z",
+      "latestVersion": "",
+      "license": "LGPL-3.0"
+    },
+    {
+      "id": "dolphin-kun-ymm43d",
+      "name": "YMM43D",
+      "description": "YMMに3D空間を追加するツール・エフェクト・図形が含まれたプラグインです。",
+      "author": "Dolphin-kun",
+      "authorUrl": "https://github.com/Dolphin-kun",
+      "repoUrl": "https://github.com/Dolphin-kun/YMM43D",
+      "downloadUrl": "https://github.com/Dolphin-kun/YMM43D/releases/tag/v3.3.0",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 5,
+      "createdAt": "2026-04-27T11:03:31Z",
+      "lastUpdated": "2026-12-01T04:36:05Z",
+      "latestVersion": "v3.3.0",
+      "license": "MIT"
+    },
+    {
+      "id": "leftcontroller0518-tilingplus",
+      "name": "TilingPlus",
+      "description": "YMM4用プラグイン、敷き詰めプラスのリポジトリです。敷き詰めプラスは、格子・曲線・3D空間散布などの配置や連番波打ちに加え、独立シード付きのランダムゆらぎ（XYZの負値やZ変動割合にも対応）や影響エリア、外部ソース連携をまとめて扱える映像エフェクトプラグインです。3D回転やビルボード表示、奥行き制御、HLSL/GPU高速化まで備えつつ、無駄な処理を抑えたシンプルな構成で実装しています。",
+      "author": "leftcontroller0518",
+      "authorUrl": "https://github.com/leftcontroller0518",
+      "repoUrl": "https://github.com/leftcontroller0518/TilingPlus",
+      "downloadUrl": "https://github.com/leftcontroller0518/TilingPlus/releases/tag/v1.1.0",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 1,
+      "createdAt": "2026-12-15T11:33:05Z",
+      "lastUpdated": "2026-12-15T11:43:50Z",
+      "latestVersion": "v1.1.0",
+      "license": "Apache-2.0"
+    },
     {
       "id": "tetra-te-ratiocropeffect",
       "name": "RatioCropEffect",
@@ -31,9 +103,9 @@
       "tags": [
         "ユーティリティ"
       ],
-      "stars": 1,
+      "stars": 3,
       "createdAt": "2026-04-21T11:20:14Z",
-      "lastUpdated": "2026-11-30T23:33:35Z",
+      "lastUpdated": "2026-12-26T14:40:16Z",
       "latestVersion": "B1",
       "license": "MIT"
     },
@@ -155,7 +227,7 @@
     {
       "id": "dolphin-kun-scopemonitortool",
       "name": "ScopeMonitorTool",
-      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラ���化して可視化できるツールプラグインを追加します。",
+      "description": "YMM4に、プレビュー画面の明るさや色のバランスなどをグラフ化して可視化できるツールプラグインを追加します。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/ScopeMonitorTool",
@@ -223,24 +295,6 @@
       "lastUpdated": "2026-11-24T13:53:21Z",
       "latestVersion": "v0.2.1",
       "license": "MIT"
-    },
-    {
-      "id": "leftcontroller0518-tilingplus",
-      "name": "TilingPlus",
-      "description": "YMM4用プラグイン、敷き詰めプラスのリポジトリです。敷き詰めプラスは、格子・曲線・3D空間散布などの配置や連番波打ちに加え、独立シード付きのランダムゆらぎ（XYZの負値やZ変動割合にも対応）や影響エリア、外部ソース連携をまとめて扱える映像エフェクトプラグインです。3D回転やビルボード表示、奥行き制御、HLSL/GPU高速化まで備えつつ、無駄な処理を抑えたシンプルな構成で実装しています。",
-      "author": "leftcontroller0518",
-      "authorUrl": "https://github.com/leftcontroller0518",
-      "repoUrl": "https://github.com/leftcontroller0518/TilingPlus",
-      "downloadUrl": "https://github.com/leftcontroller0518/TilingPlus/releases/tag/v1.0.0",
-      "category": "video-effect",
-      "tags": [
-        "映像エフェクト"
-      ],
-      "stars": 1,
-      "createdAt": "2026-12-15T11:33:05Z",
-      "lastUpdated": "2026-12-15T11:43:50Z",
-      "latestVersion": "v1.0.0",
-      "license": "Apache-2.0"
     },
     {
       "id": "leftcontroller0518-colorpicker-plus",
@@ -429,24 +483,6 @@
       "license": ""
     },
     {
-      "id": "manju-summoner-yukkurimoviemaker-plugin-community",
-      "name": "YukkuriMovieMaker.Plugin.Community",
-      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプラグインはYMM4にデフォルトで組み込まれます。",
-      "author": "manju-summoner",
-      "authorUrl": "https://github.com/manju-summoner",
-      "repoUrl": "https://github.com/manju-summoner/YukkuriMovieMaker.Plugin.Community",
-      "downloadUrl": "https://github.com/manju-summoner/YukkuriMovieMaker.Plugin.Community/releases",
-      "category": "utility",
-      "tags": [
-        "ユーティリティ"
-      ],
-      "stars": 32,
-      "createdAt": "2024-05-28T09:50:34Z",
-      "lastUpdated": "2026-11-18T07:46:50Z",
-      "latestVersion": "",
-      "license": "LGPL-3.0"
-    },
-    {
       "id": "panko200-kerningchangefont",
       "name": "KerningChangeFont",
       "description": "YMM4で動く映像エフェクトプラグインです。てとらさん制作の簡易カーニングにて、選択されたテキストに対して、フォントを変更することができるようになるプラグインです。",
@@ -480,24 +516,6 @@
       "createdAt": "2026-11-15T02:49:29Z",
       "lastUpdated": "2026-12-02T09:31:32Z",
       "latestVersion": "v2.0.0",
-      "license": "MIT"
-    },
-    {
-      "id": "dolphin-kun-ymm43d",
-      "name": "YMM43D",
-      "description": "YMMに3D空間を追加するツール・エフェクト・図形が含まれたプラグインです。",
-      "author": "Dolphin-kun",
-      "authorUrl": "https://github.com/Dolphin-kun",
-      "repoUrl": "https://github.com/Dolphin-kun/YMM43D",
-      "downloadUrl": "https://github.com/Dolphin-kun/YMM43D/releases/tag/v3.2.0",
-      "category": "video-effect",
-      "tags": [
-        "映像エフェクト"
-      ],
-      "stars": 5,
-      "createdAt": "2026-04-27T11:03:31Z",
-      "lastUpdated": "2026-12-01T04:36:05Z",
-      "latestVersion": "v3.2.0",
       "license": "MIT"
     },
     {
@@ -683,7 +701,7 @@
     {
       "id": "benikazura-letterboxshape",
       "name": "LetterBoxShape",
-      "description": "図形オブジェクトにレターボックス（画面上下や左右の黒帯）を追加します。",
+      "description": "図形オブジェ��トにレターボックス（画面上下や左右の黒帯）を追加します。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/LetterBoxShape",
@@ -701,7 +719,7 @@
     {
       "id": "benikazura-scrolleffect",
       "name": "ScrollEffect",
-      "description": "一定の方向に繰り返しスクロールを行う映像エフェクトを追加するYMM4用のプラグインです。",
+      "description": "一定���方向に繰り返しスクロールを行う映像エフェクトを追加するYMM4用のプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/ScrollEffect",
@@ -719,7 +737,7 @@
     {
       "id": "tebasaki-bsg-ymm4puppetkai",
       "name": "YMM4PuppetKai",
-      "description": "パペット変形に切れ込みを入れる機能を加えたものです。処理も変更し、同じ処理時間でより高精度になっています。",
+      "description": "パペット変形���切れ込みを入れる機能を加えたものです。処理も変更し、同じ処理時間でより高精度になっています。",
       "author": "tebasaki-bsg",
       "authorUrl": "https://github.com/tebasaki-bsg",
       "repoUrl": "https://github.com/tebasaki-bsg/YMM4PuppetKai",
@@ -773,7 +791,7 @@
     {
       "id": "benikazura-charactormotion",
       "name": "CharactorMotion",
-      "description": "20種類以上の立ち絵用アニメーションを一つの映像エフェクトにまとめたYMM4用のプラグインです。",
+      "description": "20種類以上の立ち絵用アニメーションを一��の映像エフェクトにまとめたYMM4用のプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/CharactorMotion",
@@ -935,7 +953,7 @@
     {
       "id": "benikazura-texttemplate",
       "name": "TextTemplate",
-      "description": "文字装飾をテンプレートとして保存し、ワンクリックで��ンクリックで呼び出せるプラグインです。",
+      "description": "文字装飾をテンプレートとして保存し、ワンクリックでワンクリックで呼び出せるプラグインです。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/TextTemplate",
@@ -2164,7 +2182,7 @@
     {
       "id": "kikaisya-tdd-ymm4-shape-fusion-plugin",
       "name": "YMM4_shape-fusion-plugin",
-      "description": "2つの円を接近度合いに応じて滑らかなベジェ曲線で接続する図形プラグインです｡",
+      "description": "2つの円を接近度合いに応じて滑らかなベジェ曲線で���続する図形プラグインです｡",
       "author": "kikaisya-tdd",
       "authorUrl": "https://github.com/kikaisya-tdd",
       "repoUrl": "https://github.com/kikaisya-tdd/YMM4_shape-fusion-plugin",
@@ -2276,7 +2294,7 @@
     {
       "id": "panko200-pathfolloweffect",
       "name": "PathFollowEffect",
-      "description": "YMM4で動く映像エフェクトプラグ��ンです。パスに沿ってテキストを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
+      "description": "YMM4で動く映像エフェクトプラグインです。パスに沿ってテキストを配置したり、パスに沿ってモーション(X,Y)をさせたりできます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/PathFollowEffect",
@@ -2434,9 +2452,9 @@
         "localisation",
         "translation"
       ],
-      "stars": 3,
+      "stars": 4,
       "createdAt": "2026-08-21T13:30:06Z",
-      "lastUpdated": "2026-11-21T15:35:35Z",
+      "lastUpdated": "2026-12-26T09:17:48Z",
       "latestVersion": "v1.0",
       "license": "MIT"
     },
@@ -2552,7 +2570,7 @@
     {
       "id": "haisangames813-cropzoomeffect",
       "name": "CropZoomEffect",
-      "description": "領域���で拡大縮小や移動ができるプラグインです",
+      "description": "領域内で拡大縮小や移動ができるプラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/CropZoomEffect",
@@ -2696,7 +2714,7 @@
     {
       "id": "panko200-pseudo3dsphere",
       "name": "Pseudo3DSphere",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、疑似的に3D的な球体を描画します。完璧な球体ではなく、ポリゴンを組み合わせたような見た目になります。逆に、それを利用して3D的な物体を描画することもできます。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ���を使用して、疑似的に3D的な球体を描画します。完璧な球体ではなく、ポリゴンを組み合わせたような見た目になります。逆に、それを利用して3D的な物体を描画することもできます。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Pseudo3DSphere",
@@ -3206,7 +3224,7 @@
     {
       "id": "panko200-particles3d",
       "name": "Particles3D",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、疑似的な3Dパーティクルを表示できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、疑似的な3Dパーティクルを表���できます。パラメータ量はとんでもないです。ですが、使いこなせば割と何でもできるかと思います。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Particles3D",
@@ -3224,7 +3242,7 @@
     {
       "id": "dolphin-kun-afterimage",
       "name": "Afterimage",
-      "description": "アイテムに残像を発生させるプラグインです。",
+      "description": "アイテムに残像を発生させるプラ���インです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/Afterimage",
@@ -3748,7 +3766,7 @@
     {
       "id": "panko200-ishshaperendervegas",
       "name": "ISHShapeRenderVegas",
-      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのベガスのよう���エフェクト。つまり、パスに沿ってネオンのようなライトを作成できます",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのベガスのようなエフェクト。つまり、パスに沿ってネオンのようなライトを作成できます",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeRenderVegas",
@@ -3982,7 +4000,7 @@
     {
       "id": "panko200-lightweightoutline",
       "name": "Lightweightoutline",
-      "description": "YMM4で動く映像エフェクトプラグインです。軽量化された縁取り。で��たが、現在はYMM4公式の縁取りが軽量化されており、このプラグインを使う理由はなくなりました。",
+      "description": "YMM4で動く映像エフェクトプラグインです。軽量化された縁取り。でしたが、現在はYMM4公式の縁取りが軽量化されており、このプラグインを使う理由はなくなりました。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Lightweightoutline",
@@ -4184,7 +4202,7 @@
     {
       "id": "inuinu2022-ymm4tableshapeplugin",
       "name": "YMM4TableShapePlugin",
-      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を���ける図形プラグインです。",
+      "description": "ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形プラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4TableShapePlugin",
@@ -4448,7 +4466,7 @@
     {
       "id": "dolphin-kun-reflecteffect",
       "name": "ReflectEffect",
-      "description": "YMM4に映像エフェクト「反射」エフェクトを追加するプラグインです。",
+      "description": "YMM4に映像エフェクト「反射」エフェクトを追���するプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/ReflectEffect",
