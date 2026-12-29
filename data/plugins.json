@@ -1,10 +1,48 @@
 {
-  "lastUpdated": "2026-12-27T19:30:44.765Z",
+  "lastUpdated": "2026-12-29T00:07:58.388Z",
   "plugins": [
+    {
+      "id": "pindomemain-text-palette",
+      "name": "Text-Palette",
+      "description": "YMM4 Lite 向けの字幕プリセット・素材管理プラグイン",
+      "author": "PinDomeMain",
+      "authorUrl": "https://github.com/PinDomeMain",
+      "repoUrl": "https://github.com/PinDomeMain/Text-Palette",
+      "downloadUrl": "https://github.com/PinDomeMain/Text-Palette/releases/tag/v27.0",
+      "category": "text",
+      "tags": [
+        "テキスト"
+      ],
+      "stars": 1,
+      "createdAt": "2026-12-27T17:17:50Z",
+      "lastUpdated": "2026-12-28T18:50:00Z",
+      "latestVersion": "v27.0",
+      "license": "MIT"
+    },
+    {
+      "id": "tarutaru247-ymm4-with-ai",
+      "name": "YMM4-with-AI",
+      "description": "ゆっくりMovieMaker4の同じ編集画面を、ユーザーとAIが一緒に操作するためのWindows用非公式プラグイン",
+      "author": "tarutaru247",
+      "authorUrl": "https://github.com/tarutaru247",
+      "repoUrl": "https://github.com/tarutaru247/YMM4-with-AI",
+      "downloadUrl": "https://github.com/tarutaru247/YMM4-with-AI/releases",
+      "category": "other",
+      "tags": [
+        "その他",
+        "ai",
+        "ai-agent"
+      ],
+      "stars": 7,
+      "createdAt": "2026-12-08T05:20:50Z",
+      "lastUpdated": "2026-12-27T00:22:25Z",
+      "latestVersion": "",
+      "license": "NOASSERTION"
+    },
     {
       "id": "tebasaki-bsg-ymm4areacut",
       "name": "YMM4AreaCut",
-      "description": "専用のキ��ンバスを見ながら選択した領域を切り取るエフェクトです。",
+      "description": "専用のキャンバスを見ながら選択した領域を切り取るエフェクトです。",
       "author": "tebasaki-bsg",
       "authorUrl": "https://github.com/tebasaki-bsg",
       "repoUrl": "https://github.com/tebasaki-bsg/YMM4AreaCut",
@@ -76,7 +114,7 @@
     {
       "id": "manju-summoner-yukkurimoviemaker-plugin-community",
       "name": "YukkuriMovieMaker.Plugin.Community",
-      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプ��グインはYMM4にデフォルトで組み込まれます。",
+      "description": "YMM4コミュニティで開発するYMM4プラグインです。 プラグインのサンプルも兼ねています。 ここで開発されたプラグインはYMM4にデフォルトで組み込まれます。",
       "author": "manju-summoner",
       "authorUrl": "https://github.com/manju-summoner",
       "repoUrl": "https://github.com/manju-summoner/YukkuriMovieMaker.Plugin.Community",
@@ -90,6 +128,24 @@
       "lastUpdated": "2026-11-18T07:46:50Z",
       "latestVersion": "",
       "license": "LGPL-3.0"
+    },
+    {
+      "id": "kicrage-ymm4-extra-effects",
+      "name": "ymm4-extra-effects",
+      "description": "ゆっくりMovieMaker4 用の映像エフェクト集",
+      "author": "kicrage",
+      "authorUrl": "https://github.com/kicrage",
+      "repoUrl": "https://github.com/kicrage/ymm4-extra-effects",
+      "downloadUrl": "https://github.com/kicrage/ymm4-extra-effects/releases/tag/v1.0.0",
+      "category": "video-effect",
+      "tags": [
+        "映像エフェクト"
+      ],
+      "stars": 0,
+      "createdAt": "2026-12-26T10:34:47Z",
+      "lastUpdated": "2026-12-28T14:45:20Z",
+      "latestVersion": "v1.0.0",
+      "license": ""
     },
     {
       "id": "dolphin-kun-ymm43d",
@@ -239,26 +295,6 @@
       "lastUpdated": "2026-12-24T15:13:01Z",
       "latestVersion": "v1.0.0",
       "license": "MIT"
-    },
-    {
-      "id": "tarutaru247-ymm4-with-ai",
-      "name": "YMM4-with-AI",
-      "description": "ゆっくりMovieMaker4の同じ編集画面を、ユーザーとAIが一緒に操作するためのWindows用非公式プラグイン",
-      "author": "tarutaru247",
-      "authorUrl": "https://github.com/tarutaru247",
-      "repoUrl": "https://github.com/tarutaru247/YMM4-with-AI",
-      "downloadUrl": "https://github.com/tarutaru247/YMM4-with-AI/releases",
-      "category": "other",
-      "tags": [
-        "その他",
-        "ai",
-        "ai-agent"
-      ],
-      "stars": 7,
-      "createdAt": "2026-12-08T05:20:50Z",
-      "lastUpdated": "2026-12-27T00:22:25Z",
-      "latestVersion": "",
-      "license": "NOASSERTION"
     },
     {
       "id": "dolphin-kun-multiuseredit",
@@ -465,7 +501,7 @@
     {
       "id": "dolphin-kun-ymm4physics2d",
       "name": "YMM4Physics2D",
-      "description": "YMM4に物理演算アニメーシ��ンを追加する映像エフェクトプラグインです。",
+      "description": "YMM4に物理演算アニメーションを追加する映像エフェクトプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/YMM4Physics2D",
@@ -503,7 +539,7 @@
     {
       "id": "haisangames813-characterimagereplaceeffect",
       "name": "CharacterImageReplaceEffect",
-      "description": "設定した��字を設定した画像に置き換える映像エフェクト「文字を画像に置換」を追加するプラグインです",
+      "description": "設定した文字を設定した画像に置き換える映像エフェクト「文字を画像に置換」を追加するプラグインです",
       "author": "HAIsanGames813",
       "authorUrl": "https://github.com/HAIsanGames813",
       "repoUrl": "https://github.com/HAIsanGames813/CharacterImageReplaceEffect",
@@ -521,7 +557,7 @@
     {
       "id": "panko200-kerningchangefont",
       "name": "KerningChangeFont",
-      "description": "YMM4で動く映像エフェクトプラグインです。てとらさん制作の簡易カーニングにて、選択されたテキストに対して、フォントを変更することができるようになるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。てとらさん制���の簡易カーニングにて、選択されたテキストに���して、フォントを変更することができるようになるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/KerningChangeFont",
@@ -550,7 +586,7 @@
       ],
       "stars": 2,
       "createdAt": "2026-11-15T02:49:29Z",
-      "lastUpdated": "2026-12-02T09:31:32Z",
+      "lastUpdated": "2026-12-28T14:56:30Z",
       "latestVersion": "v2.0.0",
       "license": "MIT"
     },
@@ -665,7 +701,7 @@
     {
       "id": "panko200-hdrinjector",
       "name": "HDRInjector",
-      "description": "YMM4で動く映像エフェクトプラグインかつ動画読み込みプラグインかつ動画書き出しプラグインです。YMM4でHDR動画の編集をで���るようにします。とても大変でした。",
+      "description": "YMM4で動く映像エフェクトプラグインかつ動画読み込みプラグインかつ動画書き出しプラグインです。YMM4でHDR動画の編集をできるようにします。とても大変でした。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/HDRInjector",
@@ -719,7 +755,7 @@
     {
       "id": "benikazura-drawconversioneffect",
       "name": "DrawConversionEffect",
-      "description": "本来全ての映像エフェクトを処理した後に処理される拡大率、回転角、不透明度、左右反転を映像エフェクトを紹介するタイミングで処理します。(回転角の機能はバージョン2.0.0以降削除されてます。) また、上下反転にも対応しています。",
+      "description": "本来全ての映像エフェクトを処理した後に処理される拡大率、回転角、不透明度、左右反転を映像エフェクトを紹介するタイミング��処理します。(回転角の機能はバージョン2.0.0以降削除されてます。) また、上下反転にも対応しています。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/DrawConversionEffect",
@@ -782,9 +818,9 @@
       "tags": [
         "その他"
       ],
-      "stars": 0,
+      "stars": 1,
       "createdAt": "2026-11-17T19:14:13Z",
-      "lastUpdated": "2026-11-17T19:15:45Z",
+      "lastUpdated": "2026-12-27T23:19:20Z",
       "latestVersion": "v1.2.0",
       "license": "MIT"
     },
@@ -863,7 +899,7 @@
     {
       "id": "benikazura-fanclipping",
       "name": "FanClipping",
-      "description": "AviUtlスクリプト\"扇クリッピング(R)\"(作 : rikky)の機能の一部を再現したYMM4用���プラグインです。扇クリッピング(R)としてexo出力することもできます。",
+      "description": "AviUtlスクリプト\"扇クリッピング(R)\"(作 : rikky)の機能の一部を再現したYMM4用のプラグインです。扇クリッピング(R)としてexo出力することもできます。",
       "author": "benikazura",
       "authorUrl": "https://github.com/benikazura",
       "repoUrl": "https://github.com/benikazura/FanClipping",
@@ -1962,7 +1998,7 @@
     {
       "id": "jiraiyap-speech-time-tracker",
       "name": "Speech-Time-Tracker",
-      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行えます。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％）の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリックでの再集計 ■ 詳細・ダウンロード（.ymme）",
+      "description": "タイムライン上のセリフをキャラクター別に自動で集計し、専用パネルにシンプルなテキストと棒グラフで表示します。 「特定のキャラだけ喋りすぎてないかな？」「動画のテンポ（無音時間）は適切かな？」といった確認がボタン一つで簡単に行えます。 ■ 主な機能 ・キャラクター別の合計発話時間＆比率（％���の自動計算 ・セリフの重なりを考慮した、正確な「無音時間」の集計 ・比率の棒グラフ表示、ワンクリックでの再集計 ■ 詳細・ダウンロード（.ymme）",
       "author": "jiraiyap",
       "authorUrl": "https://github.com/jiraiyap",
       "repoUrl": "https://github.com/jiraiyap/Speech-Time-Tracker",
@@ -2020,7 +2056,7 @@
     {
       "id": "panko200-i-distortchroma",
       "name": "I_DistortChroma",
-      "description": "YMM4 で動く映像エフェクトプラグインです。画像の明暗差からバンプマップを計算し、光の屈折に従ってRGBがずれて描画されるエ���ェクトです。",
+      "description": "YMM4 で動く映像エフェクトプラグインです。画像の明暗差からバンプマップを計算し、光の屈折に従ってRGBがずれて描画されるエフェクトです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/I_DistortChroma",
@@ -2164,7 +2200,7 @@
     {
       "id": "dolphin-kun-lyricmotion",
       "name": "LyricMotion",
-      "description": "YMM4のリリックモーションしながら登場退場プラグインです。",
+      "description": "YMM4のリリックモ��ションしながら登場退場プラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/LyricMotion",
@@ -3008,7 +3044,7 @@
     {
       "id": "dolphin-kun-textsplitter",
       "name": "TextSplitter",
-      "description": "テキストを文字ごとに別のアイテムとして分割することができるツールプラグインです。",
+      "description": "テキストを文字ごとに別のアイテムとして分割する���とができるツールプラグインです。",
       "author": "Dolphin-kun",
       "authorUrl": "https://github.com/Dolphin-kun",
       "repoUrl": "https://github.com/Dolphin-kun/TextSplitter",
@@ -3062,7 +3098,7 @@
     {
       "id": "panko200-iyahon-texturemap",
       "name": "Iyahon_TextureMap",
-      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、ノーマルマップ、深度マップなどをアイテムにかけて、3D的な描画ができるようになるプラグインです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、ノーマルマップ、深度マップなどをアイテムにかけて、3D的な描画ができるよ���になるプラグインです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/Iyahon_TextureMap",
@@ -3604,7 +3640,7 @@
     {
       "id": "tetra-te-ratiooutlineeffect",
       "name": "RatioOutlineEffect",
-      "description": "比率で指定できる縁取りエフェクト",
+      "description": "比率で指定できる縁取りエフェ���ト",
       "author": "tetra-te",
       "authorUrl": "https://github.com/tetra-te",
       "repoUrl": "https://github.com/tetra-te/RatioOutlineEffect",
@@ -3658,7 +3694,7 @@
     {
       "id": "panko200-ishshapemodifierpuckerbloat",
       "name": "ISHShapeModifierPuckerBloat",
-      "description": "YMM4で動く��像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
+      "description": "YMM4で動く映像エフェクトプラグインです。ISHコアを前提プラグインとして動作します。Aeのパンク・膨張を再現しようとしました。シェイプの辺を尖らせたり丸めたりする機能です。簡易パンク・膨張2とは違い、テクスチャが利用できない点については注意してください。普通に簡易パンク・膨張2使ってください",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/ISHShapeModifierPuckerBloat",
@@ -3820,7 +3856,7 @@
     {
       "id": "panko200-wavepluseffect",
       "name": "WaveplusEffect",
-      "description": "YMM4で動く映像エフェクトプラグインです。波打ちを拡張して、波打ちの種類や、固定端などを指定することができるようになります。Aeのwavewarp的な感じです。",
+      "description": "YMM4で動く映像エフェクトプラグインです。波打ちを拡張して、波打ちの種類や、固定端などを指定することが���きるようになります。Aeのwavewarp的な感じです。",
       "author": "panko200",
       "authorUrl": "https://github.com/panko200",
       "repoUrl": "https://github.com/panko200/WaveplusEffect",
@@ -4239,7 +4275,7 @@
     {
       "id": "inuinu2022-ymm4objectlistplugin",
       "name": "YMM4ObjectListPlugin",
-      "description": "YMM4（ゆっくりムービーメー��ー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
+      "description": "YMM4（ゆっくりムービーメーカー4）で作業中のタイムライン上のオブジェクト（アイテム）を一覧表示し、素早く選択・操作できるプラグインです。",
       "author": "InuInu2022",
       "authorUrl": "https://github.com/InuInu2022",
       "repoUrl": "https://github.com/InuInu2022/YMM4ObjectListPlugin",
